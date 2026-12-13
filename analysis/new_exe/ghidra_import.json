@@ -1,0 +1,7446 @@
+{
+  "binary": "Juiced.exe",
+  "file_size": 12560384,
+  "image_base": 4194304,
+  "entry_va": 6074198,
+  "size_of_image": 13103104,
+  "code_start": 4198400,
+  "code_end": 7114752,
+  "securom_start": 8028160,
+  "sections": [
+    {
+      "name": ".text",
+      "va": 4198400,
+      "vsize": 2916352,
+      "raw_size": 2913280,
+      "executable": true,
+      "writable": false,
+      "chars": 1610612768
+    },
+    {
+      "name": ".rdata",
+      "va": 7114752,
+      "vsize": 229376,
+      "raw_size": 226304,
+      "executable": false,
+      "writable": false,
+      "chars": 1073741888
+    },
+    {
+      "name": ".data",
+      "va": 7344128,
+      "vsize": 667648,
+      "raw_size": 147456,
+      "executable": false,
+      "writable": true,
+      "chars": 3221225536
+    },
+    {
+      "name": ".tls",
+      "va": 8011776,
+      "vsize": 4096,
+      "raw_size": 1024,
+      "executable": false,
+      "writable": true,
+      "chars": 3221225536
+    },
+    {
+      "name": ".rsrc",
+      "va": 8015872,
+      "vsize": 12288,
+      "raw_size": 9216,
+      "executable": false,
+      "writable": false,
+      "chars": 1073741888
+    },
+    {
+      "name": ".text",
+      "va": 8028160,
+      "vsize": 6590464,
+      "raw_size": 6588416,
+      "executable": true,
+      "writable": true,
+      "chars": 3758096416
+    },
+    {
+      "name": ".init",
+      "va": 14618624,
+      "vsize": 24576,
+      "raw_size": 23552,
+      "executable": true,
+      "writable": true,
+      "chars": 3758096416
+    },
+    {
+      "name": ".data",
+      "va": 14643200,
+      "vsize": 2445312,
+      "raw_size": 2442240,
+      "executable": true,
+      "writable": true,
+      "chars": 3758096448
+    },
+    {
+      "name": ".securom",
+      "va": 17088512,
+      "vsize": 159744,
+      "raw_size": 159744,
+      "executable": true,
+      "writable": true,
+      "chars": 3758096416
+    },
+    {
+      "name": "",
+      "va": 17248256,
+      "vsize": 47559,
+      "raw_size": 48128,
+      "executable": false,
+      "writable": true,
+      "chars": 3221225536
+    }
+  ],
+  "securom_call_sites": [
+    {
+      "src": 4198528,
+      "target": 17144944,
+      "kind": "jmp"
+    },
+    {
+      "src": 4198624,
+      "target": 17166000,
+      "kind": "jmp"
+    },
+    {
+      "src": 4198960,
+      "target": 17194960,
+      "kind": "jmp"
+    },
+    {
+      "src": 4199760,
+      "target": 17134448,
+      "kind": "jmp"
+    },
+    {
+      "src": 4221328,
+      "target": 17155280,
+      "kind": "jmp"
+    },
+    {
+      "src": 4221424,
+      "target": 17179728,
+      "kind": "jmp"
+    },
+    {
+      "src": 4225792,
+      "target": 17216416,
+      "kind": "jmp"
+    },
+    {
+      "src": 4226608,
+      "target": 17151344,
+      "kind": "jmp"
+    },
+    {
+      "src": 4226656,
+      "target": 17173520,
+      "kind": "jmp"
+    },
+    {
+      "src": 4226704,
+      "target": 17197504,
+      "kind": "jmp"
+    },
+    {
+      "src": 4229824,
+      "target": 17192016,
+      "kind": "jmp"
+    },
+    {
+      "src": 4230672,
+      "target": 17134368,
+      "kind": "jmp"
+    },
+    {
+      "src": 4230752,
+      "target": 17151296,
+      "kind": "jmp"
+    },
+    {
+      "src": 4230800,
+      "target": 17173568,
+      "kind": "jmp"
+    },
+    {
+      "src": 4231808,
+      "target": 17168784,
+      "kind": "jmp"
+    },
+    {
+      "src": 4231904,
+      "target": 17195360,
+      "kind": "jmp"
+    },
+    {
+      "src": 4232288,
+      "target": 17150144,
+      "kind": "jmp"
+    },
+    {
+      "src": 4232704,
+      "target": 17175040,
+      "kind": "jmp"
+    },
+    {
+      "src": 4234720,
+      "target": 17219264,
+      "kind": "jmp"
+    },
+    {
+      "src": 4234864,
+      "target": 17151392,
+      "kind": "jmp"
+    },
+    {
+      "src": 4234960,
+      "target": 17173728,
+      "kind": "jmp"
+    },
+    {
+      "src": 4235056,
+      "target": 17199856,
+      "kind": "jmp"
+    },
+    {
+      "src": 4235152,
+      "target": 17135040,
+      "kind": "jmp"
+    },
+    {
+      "src": 4235200,
+      "target": 17154032,
+      "kind": "jmp"
+    },
+    {
+      "src": 4235472,
+      "target": 17145056,
+      "kind": "jmp"
+    },
+    {
+      "src": 4235818,
+      "target": 15476286,
+      "kind": "jmp"
+    },
+    {
+      "src": 4236026,
+      "target": 15345422,
+      "kind": "jmp"
+    },
+    {
+      "src": 4236224,
+      "target": 17170800,
+      "kind": "jmp"
+    },
+    {
+      "src": 4237872,
+      "target": 17191872,
+      "kind": "jmp"
+    },
+    {
+      "src": 4238384,
+      "target": 17217584,
+      "kind": "jmp"
+    },
+    {
+      "src": 4238448,
+      "target": 17149376,
+      "kind": "jmp"
+    },
+    {
+      "src": 4238720,
+      "target": 17172000,
+      "kind": "jmp"
+    },
+    {
+      "src": 4238816,
+      "target": 17197088,
+      "kind": "jmp"
+    },
+    {
+      "src": 4238896,
+      "target": 17134496,
+      "kind": "jmp"
+    },
+    {
+      "src": 4239040,
+      "target": 17173616,
+      "kind": "jmp"
+    },
+    {
+      "src": 4239232,
+      "target": 17199952,
+      "kind": "jmp"
+    },
+    {
+      "src": 4239536,
+      "target": 17191392,
+      "kind": "jmp"
+    },
+    {
+      "src": 4239648,
+      "target": 17216112,
+      "kind": "jmp"
+    },
+    {
+      "src": 4241936,
+      "target": 17166656,
+      "kind": "jmp"
+    },
+    {
+      "src": 4242032,
+      "target": 17191808,
+      "kind": "jmp"
+    },
+    {
+      "src": 4247696,
+      "target": 17191264,
+      "kind": "jmp"
+    },
+    {
+      "src": 4248455,
+      "target": 12968589,
+      "kind": "jmp"
+    },
+    {
+      "src": 4250048,
+      "target": 17138640,
+      "kind": "jmp"
+    },
+    {
+      "src": 4250336,
+      "target": 17166720,
+      "kind": "jmp"
+    },
+    {
+      "src": 4293120,
+      "target": 17169104,
+      "kind": "jmp"
+    },
+    {
+      "src": 4294880,
+      "target": 17178528,
+      "kind": "jmp"
+    },
+    {
+      "src": 4295104,
+      "target": 17206016,
+      "kind": "jmp"
+    },
+    {
+      "src": 4295184,
+      "target": 17146336,
+      "kind": "jmp"
+    },
+    {
+      "src": 4295808,
+      "target": 17171152,
+      "kind": "jmp"
+    },
+    {
+      "src": 4298432,
+      "target": 17175344,
+      "kind": "jmp"
+    },
+    {
+      "src": 4299872,
+      "target": 17218080,
+      "kind": "jmp"
+    },
+    {
+      "src": 4301072,
+      "target": 17146224,
+      "kind": "jmp"
+    },
+    {
+      "src": 4303056,
+      "target": 17178448,
+      "kind": "jmp"
+    },
+    {
+      "src": 4308400,
+      "target": 17133920,
+      "kind": "jmp"
+    },
+    {
+      "src": 4308752,
+      "target": 17154208,
+      "kind": "jmp"
+    },
+    {
+      "src": 4309744,
+      "target": 17148000,
+      "kind": "jmp"
+    },
+    {
+      "src": 4309824,
+      "target": 17170992,
+      "kind": "jmp"
+    },
+    {
+      "src": 4313024,
+      "target": 17135184,
+      "kind": "jmp"
+    },
+    {
+      "src": 4313248,
+      "target": 17214992,
+      "kind": "jmp"
+    },
+    {
+      "src": 4313312,
+      "target": 17145168,
+      "kind": "jmp"
+    },
+    {
+      "src": 4313360,
+      "target": 17166880,
+      "kind": "jmp"
+    },
+    {
+      "src": 4313488,
+      "target": 17167216,
+      "kind": "jmp"
+    },
+    {
+      "src": 4313680,
+      "target": 17195504,
+      "kind": "jmp"
+    },
+    {
+      "src": 4313920,
+      "target": 17217760,
+      "kind": "jmp"
+    },
+    {
+      "src": 4314192,
+      "target": 17150224,
+      "kind": "jmp"
+    },
+    {
+      "src": 4314272,
+      "target": 17172192,
+      "kind": "jmp"
+    },
+    {
+      "src": 4315408,
+      "target": 17205424,
+      "kind": "jmp"
+    },
+    {
+      "src": 4325680,
+      "target": 17146960,
+      "kind": "jmp"
+    },
+    {
+      "src": 4325920,
+      "target": 17169136,
+      "kind": "jmp"
+    },
+    {
+      "src": 4325968,
+      "target": 17195952,
+      "kind": "jmp"
+    },
+    {
+      "src": 4326032,
+      "target": 17216752,
+      "kind": "jmp"
+    },
+    {
+      "src": 4326112,
+      "target": 17148336,
+      "kind": "jmp"
+    },
+    {
+      "src": 4326240,
+      "target": 17171456,
+      "kind": "jmp"
+    },
+    {
+      "src": 4326352,
+      "target": 17196816,
+      "kind": "jmp"
+    },
+    {
+      "src": 4326496,
+      "target": 17134080,
+      "kind": "jmp"
+    },
+    {
+      "src": 4326560,
+      "target": 17150944,
+      "kind": "jmp"
+    },
+    {
+      "src": 4326672,
+      "target": 17174416,
+      "kind": "jmp"
+    },
+    {
+      "src": 4327456,
+      "target": 17178576,
+      "kind": "jmp"
+    },
+    {
+      "src": 4327552,
+      "target": 17203728,
+      "kind": "jmp"
+    },
+    {
+      "src": 4337072,
+      "target": 17150784,
+      "kind": "jmp"
+    },
+    {
+      "src": 4337216,
+      "target": 17174320,
+      "kind": "jmp"
+    },
+    {
+      "src": 4337312,
+      "target": 17198320,
+      "kind": "jmp"
+    },
+    {
+      "src": 4337488,
+      "target": 17135408,
+      "kind": "jmp"
+    },
+    {
+      "src": 4337776,
+      "target": 17145264,
+      "kind": "jmp"
+    },
+    {
+      "src": 4338496,
+      "target": 17171232,
+      "kind": "jmp"
+    },
+    {
+      "src": 4338688,
+      "target": 17197296,
+      "kind": "jmp"
+    },
+    {
+      "src": 4338768,
+      "target": 17134000,
+      "kind": "jmp"
+    },
+    {
+      "src": 4338848,
+      "target": 17150368,
+      "kind": "jmp"
+    },
+    {
+      "src": 4339264,
+      "target": 17175696,
+      "kind": "jmp"
+    },
+    {
+      "src": 4350272,
+      "target": 17192624,
+      "kind": "jmp"
+    },
+    {
+      "src": 4351088,
+      "target": 17134256,
+      "kind": "jmp"
+    },
+    {
+      "src": 4351168,
+      "target": 17150304,
+      "kind": "jmp"
+    },
+    {
+      "src": 4351232,
+      "target": 17174256,
+      "kind": "jmp"
+    },
+    {
+      "src": 4351312,
+      "target": 17174592,
+      "kind": "jmp"
+    },
+    {
+      "src": 4351392,
+      "target": 17198176,
+      "kind": "jmp"
+    },
+    {
+      "src": 4351552,
+      "target": 17135856,
+      "kind": "jmp"
+    },
+    {
+      "src": 4352384,
+      "target": 17156752,
+      "kind": "jmp"
+    },
+    {
+      "src": 4355200,
+      "target": 17173104,
+      "kind": "jmp"
+    },
+    {
+      "src": 4360960,
+      "target": 17216592,
+      "kind": "jmp"
+    },
+    {
+      "src": 4364816,
+      "target": 17168272,
+      "kind": "jmp"
+    },
+    {
+      "src": 4365008,
+      "target": 17194448,
+      "kind": "jmp"
+    },
+    {
+      "src": 4365104,
+      "target": 17216832,
+      "kind": "jmp"
+    },
+    {
+      "src": 4365152,
+      "target": 17148176,
+      "kind": "jmp"
+    },
+    {
+      "src": 4365296,
+      "target": 17169344,
+      "kind": "jmp"
+    },
+    {
+      "src": 4365936,
+      "target": 17198048,
+      "kind": "jmp"
+    },
+    {
+      "src": 4366208,
+      "target": 17134960,
+      "kind": "jmp"
+    },
+    {
+      "src": 4367408,
+      "target": 17134128,
+      "kind": "jmp"
+    },
+    {
+      "src": 4367536,
+      "target": 17151056,
+      "kind": "jmp"
+    },
+    {
+      "src": 4367600,
+      "target": 17173264,
+      "kind": "jmp"
+    },
+    {
+      "src": 4367664,
+      "target": 17174560,
+      "kind": "jmp"
+    },
+    {
+      "src": 4368288,
+      "target": 17201552,
+      "kind": "jmp"
+    },
+    {
+      "src": 4368336,
+      "target": 17136752,
+      "kind": "jmp"
+    },
+    {
+      "src": 4368528,
+      "target": 17155120,
+      "kind": "jmp"
+    },
+    {
+      "src": 4368592,
+      "target": 17179680,
+      "kind": "jmp"
+    },
+    {
+      "src": 4370256,
+      "target": 17135776,
+      "kind": "jmp"
+    },
+    {
+      "src": 4371184,
+      "target": 17148576,
+      "kind": "jmp"
+    },
+    {
+      "src": 4371856,
+      "target": 17174464,
+      "kind": "jmp"
+    },
+    {
+      "src": 4371952,
+      "target": 17198800,
+      "kind": "jmp"
+    },
+    {
+      "src": 4372160,
+      "target": 17136128,
+      "kind": "jmp"
+    },
+    {
+      "src": 4372304,
+      "target": 17154576,
+      "kind": "jmp"
+    },
+    {
+      "src": 4372400,
+      "target": 17176960,
+      "kind": "jmp"
+    },
+    {
+      "src": 4372544,
+      "target": 17204304,
+      "kind": "jmp"
+    },
+    {
+      "src": 4372672,
+      "target": 17138144,
+      "kind": "jmp"
+    },
+    {
+      "src": 4372736,
+      "target": 17156592,
+      "kind": "jmp"
+    },
+    {
+      "src": 4372880,
+      "target": 17180736,
+      "kind": "jmp"
+    },
+    {
+      "src": 4372960,
+      "target": 17180944,
+      "kind": "jmp"
+    },
+    {
+      "src": 4375760,
+      "target": 17197376,
+      "kind": "jmp"
+    },
+    {
+      "src": 4384064,
+      "target": 17134912,
+      "kind": "jmp"
+    },
+    {
+      "src": 4387024,
+      "target": 17146064,
+      "kind": "jmp"
+    },
+    {
+      "src": 4387168,
+      "target": 17167536,
+      "kind": "jmp"
+    },
+    {
+      "src": 4389024,
+      "target": 17204544,
+      "kind": "jmp"
+    },
+    {
+      "src": 4392416,
+      "target": 17153696,
+      "kind": "jmp"
+    },
+    {
+      "src": 4392704,
+      "target": 17177168,
+      "kind": "jmp"
+    },
+    {
+      "src": 4392896,
+      "target": 17201696,
+      "kind": "jmp"
+    },
+    {
+      "src": 4399856,
+      "target": 17217504,
+      "kind": "jmp"
+    },
+    {
+      "src": 4399936,
+      "target": 17150000,
+      "kind": "jmp"
+    },
+    {
+      "src": 4400080,
+      "target": 17171488,
+      "kind": "jmp"
+    },
+    {
+      "src": 4410592,
+      "target": 17218592,
+      "kind": "jmp"
+    },
+    {
+      "src": 4414006,
+      "target": 13637566,
+      "kind": "jmp"
+    },
+    {
+      "src": 4415776,
+      "target": 17216288,
+      "kind": "jmp"
+    },
+    {
+      "src": 4416592,
+      "target": 17151232,
+      "kind": "jmp"
+    },
+    {
+      "src": 4419072,
+      "target": 17199760,
+      "kind": "jmp"
+    },
+    {
+      "src": 4419152,
+      "target": 17199024,
+      "kind": "jmp"
+    },
+    {
+      "src": 4423936,
+      "target": 17194816,
+      "kind": "jmp"
+    },
+    {
+      "src": 4434914,
+      "target": 17056116,
+      "kind": "call"
+    },
+    {
+      "src": 4435043,
+      "target": 17056245,
+      "kind": "call"
+    },
+    {
+      "src": 4435171,
+      "target": 17056373,
+      "kind": "call"
+    },
+    {
+      "src": 4435299,
+      "target": 17056501,
+      "kind": "call"
+    },
+    {
+      "src": 4435427,
+      "target": 17056629,
+      "kind": "call"
+    },
+    {
+      "src": 4435555,
+      "target": 17056757,
+      "kind": "call"
+    },
+    {
+      "src": 4435683,
+      "target": 17056885,
+      "kind": "call"
+    },
+    {
+      "src": 4435811,
+      "target": 17057013,
+      "kind": "call"
+    },
+    {
+      "src": 4435924,
+      "target": 17057126,
+      "kind": "call"
+    },
+    {
+      "src": 4436041,
+      "target": 17057243,
+      "kind": "call"
+    },
+    {
+      "src": 4436248,
+      "target": 17069726,
+      "kind": "call"
+    },
+    {
+      "src": 4451073,
+      "target": 13398929,
+      "kind": "jmp"
+    },
+    {
+      "src": 4484592,
+      "target": 17151712,
+      "kind": "jmp"
+    },
+    {
+      "src": 4485472,
+      "target": 17147808,
+      "kind": "jmp"
+    },
+    {
+      "src": 4485536,
+      "target": 17168992,
+      "kind": "jmp"
+    },
+    {
+      "src": 4485648,
+      "target": 17196560,
+      "kind": "jmp"
+    },
+    {
+      "src": 4486336,
+      "target": 17151488,
+      "kind": "jmp"
+    },
+    {
+      "src": 4486816,
+      "target": 17176688,
+      "kind": "jmp"
+    },
+    {
+      "src": 4486880,
+      "target": 17201216,
+      "kind": "jmp"
+    },
+    {
+      "src": 4486944,
+      "target": 17137008,
+      "kind": "jmp"
+    },
+    {
+      "src": 4486992,
+      "target": 17155088,
+      "kind": "jmp"
+    },
+    {
+      "src": 4487024,
+      "target": 17178400,
+      "kind": "jmp"
+    },
+    {
+      "src": 4487072,
+      "target": 17203664,
+      "kind": "jmp"
+    },
+    {
+      "src": 4500770,
+      "target": 15287808,
+      "kind": "jmp"
+    },
+    {
+      "src": 4512384,
+      "target": 17147872,
+      "kind": "jmp"
+    },
+    {
+      "src": 4512512,
+      "target": 17170688,
+      "kind": "jmp"
+    },
+    {
+      "src": 4512624,
+      "target": 17196672,
+      "kind": "jmp"
+    },
+    {
+      "src": 4513168,
+      "target": 17198016,
+      "kind": "jmp"
+    },
+    {
+      "src": 4513200,
+      "target": 17134640,
+      "kind": "jmp"
+    },
+    {
+      "src": 4513797,
+      "target": 17147275,
+      "kind": "call"
+    },
+    {
+      "src": 4514002,
+      "target": 17147480,
+      "kind": "call"
+    },
+    {
+      "src": 4514411,
+      "target": 17143805,
+      "kind": "jmp"
+    },
+    {
+      "src": 4546832,
+      "target": 17216448,
+      "kind": "jmp"
+    },
+    {
+      "src": 4546976,
+      "target": 17148080,
+      "kind": "jmp"
+    },
+    {
+      "src": 4557680,
+      "target": 17196704,
+      "kind": "jmp"
+    },
+    {
+      "src": 4557824,
+      "target": 17133728,
+      "kind": "jmp"
+    },
+    {
+      "src": 4558208,
+      "target": 17174656,
+      "kind": "jmp"
+    },
+    {
+      "src": 4558544,
+      "target": 17200688,
+      "kind": "jmp"
+    },
+    {
+      "src": 4559440,
+      "target": 17196896,
+      "kind": "jmp"
+    },
+    {
+      "src": 4563312,
+      "target": 17216880,
+      "kind": "jmp"
+    },
+    {
+      "src": 4564208,
+      "target": 17152592,
+      "kind": "jmp"
+    },
+    {
+      "src": 4564736,
+      "target": 17178848,
+      "kind": "jmp"
+    },
+    {
+      "src": 4564784,
+      "target": 17204512,
+      "kind": "jmp"
+    },
+    {
+      "src": 4569584,
+      "target": 17140144,
+      "kind": "jmp"
+    },
+    {
+      "src": 4570288,
+      "target": 17173328,
+      "kind": "jmp"
+    },
+    {
+      "src": 4570480,
+      "target": 17198496,
+      "kind": "jmp"
+    },
+    {
+      "src": 4577712,
+      "target": 17184592,
+      "kind": "jmp"
+    },
+    {
+      "src": 4583424,
+      "target": 17193904,
+      "kind": "jmp"
+    },
+    {
+      "src": 4586096,
+      "target": 17148448,
+      "kind": "jmp"
+    },
+    {
+      "src": 4587088,
+      "target": 17176304,
+      "kind": "jmp"
+    },
+    {
+      "src": 4587376,
+      "target": 17201488,
+      "kind": "jmp"
+    },
+    {
+      "src": 4587456,
+      "target": 17136816,
+      "kind": "jmp"
+    },
+    {
+      "src": 4587504,
+      "target": 17177104,
+      "kind": "jmp"
+    },
+    {
+      "src": 4587568,
+      "target": 17168720,
+      "kind": "jmp"
+    },
+    {
+      "src": 4587664,
+      "target": 17195248,
+      "kind": "jmp"
+    },
+    {
+      "src": 4587776,
+      "target": 17217008,
+      "kind": "jmp"
+    },
+    {
+      "src": 4589296,
+      "target": 17154784,
+      "kind": "jmp"
+    },
+    {
+      "src": 4591856,
+      "target": 17168880,
+      "kind": "jmp"
+    },
+    {
+      "src": 4591968,
+      "target": 17196448,
+      "kind": "jmp"
+    },
+    {
+      "src": 4592080,
+      "target": 17217648,
+      "kind": "jmp"
+    },
+    {
+      "src": 4592112,
+      "target": 17149552,
+      "kind": "jmp"
+    },
+    {
+      "src": 4596160,
+      "target": 17169600,
+      "kind": "jmp"
+    },
+    {
+      "src": 4597216,
+      "target": 17176592,
+      "kind": "jmp"
+    },
+    {
+      "src": 4597296,
+      "target": 17201600,
+      "kind": "jmp"
+    },
+    {
+      "src": 4597376,
+      "target": 17136864,
+      "kind": "jmp"
+    },
+    {
+      "src": 4598448,
+      "target": 17169536,
+      "kind": "jmp"
+    },
+    {
+      "src": 4603656,
+      "target": 17224858,
+      "kind": "call"
+    },
+    {
+      "src": 4613280,
+      "target": 17175200,
+      "kind": "jmp"
+    },
+    {
+      "src": 4613424,
+      "target": 17200768,
+      "kind": "jmp"
+    },
+    {
+      "src": 4617420,
+      "target": 11433279,
+      "kind": "jmp"
+    },
+    {
+      "src": 4617946,
+      "target": 11433805,
+      "kind": "jmp"
+    },
+    {
+      "src": 4619597,
+      "target": 11435456,
+      "kind": "jmp"
+    },
+    {
+      "src": 4619681,
+      "target": 11435540,
+      "kind": "jmp"
+    },
+    {
+      "src": 4619827,
+      "target": 11435686,
+      "kind": "jmp"
+    },
+    {
+      "src": 4624240,
+      "target": 17177456,
+      "kind": "jmp"
+    },
+    {
+      "src": 4638944,
+      "target": 17181264,
+      "kind": "jmp"
+    },
+    {
+      "src": 4644464,
+      "target": 17136272,
+      "kind": "jmp"
+    },
+    {
+      "src": 4648288,
+      "target": 17152800,
+      "kind": "jmp"
+    },
+    {
+      "src": 4655328,
+      "target": 17160016,
+      "kind": "jmp"
+    },
+    {
+      "src": 4656848,
+      "target": 17200896,
+      "kind": "jmp"
+    },
+    {
+      "src": 4658384,
+      "target": 17200464,
+      "kind": "jmp"
+    },
+    {
+      "src": 4658528,
+      "target": 17136592,
+      "kind": "jmp"
+    },
+    {
+      "src": 4658576,
+      "target": 17154512,
+      "kind": "jmp"
+    },
+    {
+      "src": 4659120,
+      "target": 17180528,
+      "kind": "jmp"
+    },
+    {
+      "src": 4663392,
+      "target": 17181504,
+      "kind": "jmp"
+    },
+    {
+      "src": 4666224,
+      "target": 17197680,
+      "kind": "jmp"
+    },
+    {
+      "src": 4667440,
+      "target": 17139536,
+      "kind": "jmp"
+    },
+    {
+      "src": 4668624,
+      "target": 17173952,
+      "kind": "jmp"
+    },
+    {
+      "src": 4670944,
+      "target": 17176752,
+      "kind": "jmp"
+    },
+    {
+      "src": 4673424,
+      "target": 17137488,
+      "kind": "jmp"
+    },
+    {
+      "src": 4687936,
+      "target": 17159808,
+      "kind": "jmp"
+    },
+    {
+      "src": 4694832,
+      "target": 17173824,
+      "kind": "jmp"
+    },
+    {
+      "src": 4711632,
+      "target": 17200320,
+      "kind": "jmp"
+    },
+    {
+      "src": 4715696,
+      "target": 17135088,
+      "kind": "jmp"
+    },
+    {
+      "src": 4716528,
+      "target": 17156048,
+      "kind": "jmp"
+    },
+    {
+      "src": 4716832,
+      "target": 17185344,
+      "kind": "jmp"
+    },
+    {
+      "src": 4717072,
+      "target": 17217680,
+      "kind": "jmp"
+    },
+    {
+      "src": 4717152,
+      "target": 17149584,
+      "kind": "jmp"
+    },
+    {
+      "src": 4717376,
+      "target": 17172096,
+      "kind": "jmp"
+    },
+    {
+      "src": 4717472,
+      "target": 17197168,
+      "kind": "jmp"
+    },
+    {
+      "src": 4717584,
+      "target": 17197552,
+      "kind": "jmp"
+    },
+    {
+      "src": 4717792,
+      "target": 17134736,
+      "kind": "jmp"
+    },
+    {
+      "src": 4718716,
+      "target": 11686274,
+      "kind": "jmp"
+    },
+    {
+      "src": 4723680,
+      "target": 17134848,
+      "kind": "jmp"
+    },
+    {
+      "src": 4723744,
+      "target": 17154368,
+      "kind": "jmp"
+    },
+    {
+      "src": 4723856,
+      "target": 17175424,
+      "kind": "jmp"
+    },
+    {
+      "src": 4724074,
+      "target": 13671930,
+      "kind": "jmp"
+    },
+    {
+      "src": 4726426,
+      "target": 13674282,
+      "kind": "jmp"
+    },
+    {
+      "src": 4733664,
+      "target": 17218352,
+      "kind": "jmp"
+    },
+    {
+      "src": 4734880,
+      "target": 17178768,
+      "kind": "jmp"
+    },
+    {
+      "src": 4734960,
+      "target": 17204432,
+      "kind": "jmp"
+    },
+    {
+      "src": 4735040,
+      "target": 17195856,
+      "kind": "jmp"
+    },
+    {
+      "src": 4737760,
+      "target": 17149696,
+      "kind": "jmp"
+    },
+    {
+      "src": 4738064,
+      "target": 17174016,
+      "kind": "jmp"
+    },
+    {
+      "src": 4738304,
+      "target": 17200608,
+      "kind": "jmp"
+    },
+    {
+      "src": 4738384,
+      "target": 17135712,
+      "kind": "jmp"
+    },
+    {
+      "src": 4738448,
+      "target": 17154480,
+      "kind": "jmp"
+    },
+    {
+      "src": 4738480,
+      "target": 17175968,
+      "kind": "jmp"
+    },
+    {
+      "src": 4757472,
+      "target": 17180816,
+      "kind": "jmp"
+    },
+    {
+      "src": 4757600,
+      "target": 17182272,
+      "kind": "jmp"
+    },
+    {
+      "src": 4757808,
+      "target": 17208960,
+      "kind": "jmp"
+    },
+    {
+      "src": 4757904,
+      "target": 17140448,
+      "kind": "jmp"
+    },
+    {
+      "src": 4757968,
+      "target": 17161856,
+      "kind": "jmp"
+    },
+    {
+      "src": 4763680,
+      "target": 17169184,
+      "kind": "jmp"
+    },
+    {
+      "src": 4765928,
+      "target": 13975672,
+      "kind": "call"
+    },
+    {
+      "src": 4766352,
+      "target": 17218208,
+      "kind": "jmp"
+    },
+    {
+      "src": 4768080,
+      "target": 17149632,
+      "kind": "jmp"
+    },
+    {
+      "src": 4768304,
+      "target": 17172976,
+      "kind": "jmp"
+    },
+    {
+      "src": 4769936,
+      "target": 17207024,
+      "kind": "jmp"
+    },
+    {
+      "src": 4773696,
+      "target": 17139024,
+      "kind": "jmp"
+    },
+    {
+      "src": 4773792,
+      "target": 17157040,
+      "kind": "jmp"
+    },
+    {
+      "src": 4777008,
+      "target": 17175760,
+      "kind": "jmp"
+    },
+    {
+      "src": 4781392,
+      "target": 17201280,
+      "kind": "jmp"
+    },
+    {
+      "src": 4781472,
+      "target": 17136640,
+      "kind": "jmp"
+    },
+    {
+      "src": 4781552,
+      "target": 17154672,
+      "kind": "jmp"
+    },
+    {
+      "src": 4781632,
+      "target": 17178672,
+      "kind": "jmp"
+    },
+    {
+      "src": 4793792,
+      "target": 17177376,
+      "kind": "jmp"
+    },
+    {
+      "src": 4807248,
+      "target": 17218384,
+      "kind": "jmp"
+    },
+    {
+      "src": 4813360,
+      "target": 17134336,
+      "kind": "jmp"
+    },
+    {
+      "src": 4813392,
+      "target": 17151120,
+      "kind": "jmp"
+    },
+    {
+      "src": 4815056,
+      "target": 17185104,
+      "kind": "jmp"
+    },
+    {
+      "src": 4817712,
+      "target": 17198896,
+      "kind": "jmp"
+    },
+    {
+      "src": 4818560,
+      "target": 17162448,
+      "kind": "jmp"
+    },
+    {
+      "src": 4818880,
+      "target": 17187216,
+      "kind": "jmp"
+    },
+    {
+      "src": 4819024,
+      "target": 17212768,
+      "kind": "jmp"
+    },
+    {
+      "src": 4819168,
+      "target": 17144176,
+      "kind": "jmp"
+    },
+    {
+      "src": 4819440,
+      "target": 17165568,
+      "kind": "jmp"
+    },
+    {
+      "src": 4819984,
+      "target": 17205312,
+      "kind": "jmp"
+    },
+    {
+      "src": 4820064,
+      "target": 17138208,
+      "kind": "jmp"
+    },
+    {
+      "src": 4820496,
+      "target": 17160720,
+      "kind": "jmp"
+    },
+    {
+      "src": 4820752,
+      "target": 17186336,
+      "kind": "jmp"
+    },
+    {
+      "src": 4820912,
+      "target": 17211312,
+      "kind": "jmp"
+    },
+    {
+      "src": 4823904,
+      "target": 17202800,
+      "kind": "jmp"
+    },
+    {
+      "src": 4826848,
+      "target": 17211184,
+      "kind": "jmp"
+    },
+    {
+      "src": 4826976,
+      "target": 17142768,
+      "kind": "jmp"
+    },
+    {
+      "src": 4827072,
+      "target": 17164208,
+      "kind": "jmp"
+    },
+    {
+      "src": 4827136,
+      "target": 17188544,
+      "kind": "jmp"
+    },
+    {
+      "src": 4827200,
+      "target": 17212576,
+      "kind": "jmp"
+    },
+    {
+      "src": 4827392,
+      "target": 17165440,
+      "kind": "jmp"
+    },
+    {
+      "src": 4828448,
+      "target": 17206480,
+      "kind": "jmp"
+    },
+    {
+      "src": 4829088,
+      "target": 17141440,
+      "kind": "jmp"
+    },
+    {
+      "src": 4842548,
+      "target": 13274820,
+      "kind": "call"
+    },
+    {
+      "src": 4844592,
+      "target": 17155776,
+      "kind": "jmp"
+    },
+    {
+      "src": 4844704,
+      "target": 17180416,
+      "kind": "jmp"
+    },
+    {
+      "src": 4846528,
+      "target": 17180288,
+      "kind": "jmp"
+    },
+    {
+      "src": 4847104,
+      "target": 17210704,
+      "kind": "jmp"
+    },
+    {
+      "src": 4847328,
+      "target": 17141488,
+      "kind": "jmp"
+    },
+    {
+      "src": 4848480,
+      "target": 17178368,
+      "kind": "jmp"
+    },
+    {
+      "src": 4849152,
+      "target": 17207856,
+      "kind": "jmp"
+    },
+    {
+      "src": 4849312,
+      "target": 17208688,
+      "kind": "jmp"
+    },
+    {
+      "src": 4850256,
+      "target": 17206352,
+      "kind": "jmp"
+    },
+    {
+      "src": 4852288,
+      "target": 17155376,
+      "kind": "jmp"
+    },
+    {
+      "src": 4852416,
+      "target": 17179920,
+      "kind": "jmp"
+    },
+    {
+      "src": 4853472,
+      "target": 17212224,
+      "kind": "jmp"
+    },
+    {
+      "src": 4857904,
+      "target": 17202192,
+      "kind": "jmp"
+    },
+    {
+      "src": 4859152,
+      "target": 17163744,
+      "kind": "jmp"
+    },
+    {
+      "src": 4859312,
+      "target": 17187968,
+      "kind": "jmp"
+    },
+    {
+      "src": 4860848,
+      "target": 17139696,
+      "kind": "jmp"
+    },
+    {
+      "src": 4862064,
+      "target": 17137056,
+      "kind": "jmp"
+    },
+    {
+      "src": 4864384,
+      "target": 17166848,
+      "kind": "jmp"
+    },
+    {
+      "src": 4864416,
+      "target": 17192064,
+      "kind": "jmp"
+    },
+    {
+      "src": 4866160,
+      "target": 17203392,
+      "kind": "jmp"
+    },
+    {
+      "src": 4867104,
+      "target": 17141264,
+      "kind": "jmp"
+    },
+    {
+      "src": 4867280,
+      "target": 17162928,
+      "kind": "jmp"
+    },
+    {
+      "src": 4867632,
+      "target": 17188608,
+      "kind": "jmp"
+    },
+    {
+      "src": 4867952,
+      "target": 17190096,
+      "kind": "jmp"
+    },
+    {
+      "src": 4868112,
+      "target": 17214640,
+      "kind": "jmp"
+    },
+    {
+      "src": 4871920,
+      "target": 17144592,
+      "kind": "jmp"
+    },
+    {
+      "src": 4873520,
+      "target": 17186528,
+      "kind": "jmp"
+    },
+    {
+      "src": 4873632,
+      "target": 17211552,
+      "kind": "jmp"
+    },
+    {
+      "src": 4873744,
+      "target": 17142976,
+      "kind": "jmp"
+    },
+    {
+      "src": 4873952,
+      "target": 17187744,
+      "kind": "jmp"
+    },
+    {
+      "src": 4874160,
+      "target": 17212848,
+      "kind": "jmp"
+    },
+    {
+      "src": 4874304,
+      "target": 17203248,
+      "kind": "jmp"
+    },
+    {
+      "src": 4874448,
+      "target": 17137968,
+      "kind": "jmp"
+    },
+    {
+      "src": 4874624,
+      "target": 17155504,
+      "kind": "jmp"
+    },
+    {
+      "src": 4875152,
+      "target": 17185264,
+      "kind": "jmp"
+    },
+    {
+      "src": 4875232,
+      "target": 17208624,
+      "kind": "jmp"
+    },
+    {
+      "src": 4875376,
+      "target": 17141136,
+      "kind": "jmp"
+    },
+    {
+      "src": 4875504,
+      "target": 17162768,
+      "kind": "jmp"
+    },
+    {
+      "src": 4875664,
+      "target": 17187136,
+      "kind": "jmp"
+    },
+    {
+      "src": 4875744,
+      "target": 17187392,
+      "kind": "jmp"
+    },
+    {
+      "src": 4876096,
+      "target": 17214048,
+      "kind": "jmp"
+    },
+    {
+      "src": 4876176,
+      "target": 17144768,
+      "kind": "jmp"
+    },
+    {
+      "src": 4876624,
+      "target": 17166752,
+      "kind": "jmp"
+    },
+    {
+      "src": 4876720,
+      "target": 17192224,
+      "kind": "jmp"
+    },
+    {
+      "src": 4876912,
+      "target": 17138880,
+      "kind": "jmp"
+    },
+    {
+      "src": 4877008,
+      "target": 17180096,
+      "kind": "jmp"
+    },
+    {
+      "src": 4877200,
+      "target": 17206864,
+      "kind": "jmp"
+    },
+    {
+      "src": 4877280,
+      "target": 17139600,
+      "kind": "jmp"
+    },
+    {
+      "src": 4877376,
+      "target": 17160976,
+      "kind": "jmp"
+    },
+    {
+      "src": 4877584,
+      "target": 17186464,
+      "kind": "jmp"
+    },
+    {
+      "src": 4884896,
+      "target": 17192112,
+      "kind": "jmp"
+    },
+    {
+      "src": 4885008,
+      "target": 17138768,
+      "kind": "jmp"
+    },
+    {
+      "src": 4885120,
+      "target": 17155888,
+      "kind": "jmp"
+    },
+    {
+      "src": 4885280,
+      "target": 17181344,
+      "kind": "jmp"
+    },
+    {
+      "src": 4885440,
+      "target": 17206720,
+      "kind": "jmp"
+    },
+    {
+      "src": 4885600,
+      "target": 17208000,
+      "kind": "jmp"
+    },
+    {
+      "src": 4886048,
+      "target": 17142864,
+      "kind": "jmp"
+    },
+    {
+      "src": 4886160,
+      "target": 17163904,
+      "kind": "jmp"
+    },
+    {
+      "src": 4887072,
+      "target": 17159568,
+      "kind": "jmp"
+    },
+    {
+      "src": 4887488,
+      "target": 17185712,
+      "kind": "jmp"
+    },
+    {
+      "src": 4888416,
+      "target": 17213888,
+      "kind": "jmp"
+    },
+    {
+      "src": 4888576,
+      "target": 17166080,
+      "kind": "jmp"
+    },
+    {
+      "src": 4889280,
+      "target": 17205904,
+      "kind": "jmp"
+    },
+    {
+      "src": 4889392,
+      "target": 17139424,
+      "kind": "jmp"
+    },
+    {
+      "src": 4889504,
+      "target": 17159952,
+      "kind": "jmp"
+    },
+    {
+      "src": 4889568,
+      "target": 17181936,
+      "kind": "jmp"
+    },
+    {
+      "src": 4891520,
+      "target": 17185584,
+      "kind": "jmp"
+    },
+    {
+      "src": 4891648,
+      "target": 17210928,
+      "kind": "jmp"
+    },
+    {
+      "src": 4891952,
+      "target": 17143216,
+      "kind": "jmp"
+    },
+    {
+      "src": 4892960,
+      "target": 17167008,
+      "kind": "jmp"
+    },
+    {
+      "src": 4897872,
+      "target": 17208448,
+      "kind": "jmp"
+    },
+    {
+      "src": 4898048,
+      "target": 17210752,
+      "kind": "jmp"
+    },
+    {
+      "src": 4899200,
+      "target": 17205520,
+      "kind": "jmp"
+    },
+    {
+      "src": 4915760,
+      "target": 17140080,
+      "kind": "jmp"
+    },
+    {
+      "src": 4917520,
+      "target": 17167408,
+      "kind": "jmp"
+    },
+    {
+      "src": 4917648,
+      "target": 17192768,
+      "kind": "jmp"
+    },
+    {
+      "src": 4918736,
+      "target": 17141664,
+      "kind": "jmp"
+    },
+    {
+      "src": 4920192,
+      "target": 17161344,
+      "kind": "jmp"
+    },
+    {
+      "src": 4920544,
+      "target": 17186816,
+      "kind": "jmp"
+    },
+    {
+      "src": 4920592,
+      "target": 17212352,
+      "kind": "jmp"
+    },
+    {
+      "src": 4920672,
+      "target": 17143680,
+      "kind": "jmp"
+    },
+    {
+      "src": 4920944,
+      "target": 17165312,
+      "kind": "jmp"
+    },
+    {
+      "src": 4921024,
+      "target": 17189328,
+      "kind": "jmp"
+    },
+    {
+      "src": 4921088,
+      "target": 17214128,
+      "kind": "jmp"
+    },
+    {
+      "src": 4921168,
+      "target": 17144800,
+      "kind": "jmp"
+    },
+    {
+      "src": 4925456,
+      "target": 17166160,
+      "kind": "jmp"
+    },
+    {
+      "src": 4931088,
+      "target": 17212288,
+      "kind": "jmp"
+    },
+    {
+      "src": 4931488,
+      "target": 17213680,
+      "kind": "jmp"
+    },
+    {
+      "src": 4932352,
+      "target": 17208800,
+      "kind": "jmp"
+    },
+    {
+      "src": 4934768,
+      "target": 17161184,
+      "kind": "jmp"
+    },
+    {
+      "src": 4936240,
+      "target": 17160336,
+      "kind": "jmp"
+    },
+    {
+      "src": 4936656,
+      "target": 17185968,
+      "kind": "jmp"
+    },
+    {
+      "src": 4936848,
+      "target": 17211664,
+      "kind": "jmp"
+    },
+    {
+      "src": 4937168,
+      "target": 17165200,
+      "kind": "jmp"
+    },
+    {
+      "src": 4938592,
+      "target": 17206944,
+      "kind": "jmp"
+    },
+    {
+      "src": 4938912,
+      "target": 17141008,
+      "kind": "jmp"
+    },
+    {
+      "src": 4939344,
+      "target": 17164944,
+      "kind": "jmp"
+    },
+    {
+      "src": 4940528,
+      "target": 17160400,
+      "kind": "jmp"
+    },
+    {
+      "src": 4940800,
+      "target": 17186640,
+      "kind": "jmp"
+    },
+    {
+      "src": 4940992,
+      "target": 17211824,
+      "kind": "jmp"
+    },
+    {
+      "src": 4941184,
+      "target": 17143472,
+      "kind": "jmp"
+    },
+    {
+      "src": 4942832,
+      "target": 17184288,
+      "kind": "jmp"
+    },
+    {
+      "src": 4947136,
+      "target": 17210016,
+      "kind": "jmp"
+    },
+    {
+      "src": 4947520,
+      "target": 17212432,
+      "kind": "jmp"
+    },
+    {
+      "src": 4947872,
+      "target": 17144640,
+      "kind": "jmp"
+    },
+    {
+      "src": 4948288,
+      "target": 17138976,
+      "kind": "jmp"
+    },
+    {
+      "src": 4948336,
+      "target": 17156352,
+      "kind": "jmp"
+    },
+    {
+      "src": 4948576,
+      "target": 17182176,
+      "kind": "jmp"
+    },
+    {
+      "src": 4948672,
+      "target": 17207344,
+      "kind": "jmp"
+    },
+    {
+      "src": 4950992,
+      "target": 17183072,
+      "kind": "jmp"
+    },
+    {
+      "src": 4952208,
+      "target": 17179056,
+      "kind": "jmp"
+    },
+    {
+      "src": 4952832,
+      "target": 17209072,
+      "kind": "jmp"
+    },
+    {
+      "src": 4953520,
+      "target": 17143728,
+      "kind": "jmp"
+    },
+    {
+      "src": 4954887,
+      "target": 12115865,
+      "kind": "call"
+    },
+    {
+      "src": 4955136,
+      "target": 17185920,
+      "kind": "jmp"
+    },
+    {
+      "src": 4959664,
+      "target": 17211760,
+      "kind": "jmp"
+    },
+    {
+      "src": 4959728,
+      "target": 17142336,
+      "kind": "jmp"
+    },
+    {
+      "src": 4959776,
+      "target": 17164272,
+      "kind": "jmp"
+    },
+    {
+      "src": 4960400,
+      "target": 17155200,
+      "kind": "jmp"
+    },
+    {
+      "src": 4960480,
+      "target": 17178896,
+      "kind": "jmp"
+    },
+    {
+      "src": 4964848,
+      "target": 17181216,
+      "kind": "jmp"
+    },
+    {
+      "src": 4966048,
+      "target": 17213600,
+      "kind": "jmp"
+    },
+    {
+      "src": 4970864,
+      "target": 17147312,
+      "kind": "jmp"
+    },
+    {
+      "src": 4971264,
+      "target": 17182032,
+      "kind": "jmp"
+    },
+    {
+      "src": 4971408,
+      "target": 17207232,
+      "kind": "jmp"
+    },
+    {
+      "src": 4971984,
+      "target": 17142160,
+      "kind": "jmp"
+    },
+    {
+      "src": 4973008,
+      "target": 17157632,
+      "kind": "jmp"
+    },
+    {
+      "src": 4973184,
+      "target": 17182384,
+      "kind": "jmp"
+    },
+    {
+      "src": 4974752,
+      "target": 17215968,
+      "kind": "jmp"
+    },
+    {
+      "src": 4974896,
+      "target": 17147200,
+      "kind": "jmp"
+    },
+    {
+      "src": 4975008,
+      "target": 17168608,
+      "kind": "jmp"
+    },
+    {
+      "src": 4975088,
+      "target": 17194752,
+      "kind": "jmp"
+    },
+    {
+      "src": 4977200,
+      "target": 17207184,
+      "kind": "jmp"
+    },
+    {
+      "src": 4983456,
+      "target": 17158224,
+      "kind": "jmp"
+    },
+    {
+      "src": 5002144,
+      "target": 17162352,
+      "kind": "jmp"
+    },
+    {
+      "src": 5012264,
+      "target": 9238704,
+      "kind": "jmp"
+    },
+    {
+      "src": 5012768,
+      "target": 17211920,
+      "kind": "jmp"
+    },
+    {
+      "src": 5012848,
+      "target": 17212000,
+      "kind": "jmp"
+    },
+    {
+      "src": 5013072,
+      "target": 17144096,
+      "kind": "jmp"
+    },
+    {
+      "src": 5027346,
+      "target": 13450914,
+      "kind": "jmp"
+    },
+    {
+      "src": 5035248,
+      "target": 17142384,
+      "kind": "jmp"
+    },
+    {
+      "src": 5038048,
+      "target": 17189808,
+      "kind": "jmp"
+    },
+    {
+      "src": 5040144,
+      "target": 17191616,
+      "kind": "jmp"
+    },
+    {
+      "src": 5046452,
+      "target": 13470020,
+      "kind": "jmp"
+    },
+    {
+      "src": 5055312,
+      "target": 17203056,
+      "kind": "jmp"
+    },
+    {
+      "src": 5056160,
+      "target": 17165728,
+      "kind": "jmp"
+    },
+    {
+      "src": 5058960,
+      "target": 17181856,
+      "kind": "jmp"
+    },
+    {
+      "src": 5063972,
+      "target": 14339626,
+      "kind": "jmp"
+    },
+    {
+      "src": 5068624,
+      "target": 17215776,
+      "kind": "jmp"
+    },
+    {
+      "src": 5070048,
+      "target": 17163376,
+      "kind": "jmp"
+    },
+    {
+      "src": 5070368,
+      "target": 17189104,
+      "kind": "jmp"
+    },
+    {
+      "src": 5070560,
+      "target": 17213200,
+      "kind": "jmp"
+    },
+    {
+      "src": 5072672,
+      "target": 17214848,
+      "kind": "jmp"
+    },
+    {
+      "src": 5072832,
+      "target": 17145216,
+      "kind": "jmp"
+    },
+    {
+      "src": 5072880,
+      "target": 17166256,
+      "kind": "jmp"
+    },
+    {
+      "src": 5073024,
+      "target": 17192416,
+      "kind": "jmp"
+    },
+    {
+      "src": 5076902,
+      "target": 13502006,
+      "kind": "jmp"
+    },
+    {
+      "src": 5079456,
+      "target": 17181824,
+      "kind": "jmp"
+    },
+    {
+      "src": 5080928,
+      "target": 17215376,
+      "kind": "jmp"
+    },
+    {
+      "src": 5081312,
+      "target": 17146592,
+      "kind": "jmp"
+    },
+    {
+      "src": 5084816,
+      "target": 17165648,
+      "kind": "jmp"
+    },
+    {
+      "src": 5084896,
+      "target": 17190720,
+      "kind": "jmp"
+    },
+    {
+      "src": 5085104,
+      "target": 17215056,
+      "kind": "jmp"
+    },
+    {
+      "src": 5095328,
+      "target": 17190256,
+      "kind": "jmp"
+    },
+    {
+      "src": 5095728,
+      "target": 17181696,
+      "kind": "jmp"
+    },
+    {
+      "src": 5117280,
+      "target": 17213504,
+      "kind": "jmp"
+    },
+    {
+      "src": 5118288,
+      "target": 17148416,
+      "kind": "jmp"
+    },
+    {
+      "src": 5118480,
+      "target": 17182000,
+      "kind": "jmp"
+    },
+    {
+      "src": 5121744,
+      "target": 17191184,
+      "kind": "jmp"
+    },
+    {
+      "src": 5137072,
+      "target": 17210480,
+      "kind": "jmp"
+    },
+    {
+      "src": 5137296,
+      "target": 17141984,
+      "kind": "jmp"
+    },
+    {
+      "src": 5137472,
+      "target": 17165072,
+      "kind": "jmp"
+    },
+    {
+      "src": 5137600,
+      "target": 17188288,
+      "kind": "jmp"
+    },
+    {
+      "src": 5142784,
+      "target": 17196048,
+      "kind": "jmp"
+    },
+    {
+      "src": 5143296,
+      "target": 17140944,
+      "kind": "jmp"
+    },
+    {
+      "src": 5143360,
+      "target": 17161760,
+      "kind": "jmp"
+    },
+    {
+      "src": 5145503,
+      "target": 16202791,
+      "kind": "jmp"
+    },
+    {
+      "src": 5146368,
+      "target": 17166400,
+      "kind": "jmp"
+    },
+    {
+      "src": 5147120,
+      "target": 17196336,
+      "kind": "jmp"
+    },
+    {
+      "src": 5149168,
+      "target": 17207776,
+      "kind": "jmp"
+    },
+    {
+      "src": 5149232,
+      "target": 17161680,
+      "kind": "jmp"
+    },
+    {
+      "src": 5149360,
+      "target": 17186192,
+      "kind": "jmp"
+    },
+    {
+      "src": 5149472,
+      "target": 17211728,
+      "kind": "jmp"
+    },
+    {
+      "src": 5149936,
+      "target": 17143984,
+      "kind": "jmp"
+    },
+    {
+      "src": 5150048,
+      "target": 17165392,
+      "kind": "jmp"
+    },
+    {
+      "src": 5150096,
+      "target": 17189296,
+      "kind": "jmp"
+    },
+    {
+      "src": 5151568,
+      "target": 17140544,
+      "kind": "jmp"
+    },
+    {
+      "src": 5152528,
+      "target": 17165792,
+      "kind": "jmp"
+    },
+    {
+      "src": 5152560,
+      "target": 17190928,
+      "kind": "jmp"
+    },
+    {
+      "src": 5152640,
+      "target": 17214320,
+      "kind": "jmp"
+    },
+    {
+      "src": 5152720,
+      "target": 17214576,
+      "kind": "jmp"
+    },
+    {
+      "src": 5152880,
+      "target": 17206096,
+      "kind": "jmp"
+    },
+    {
+      "src": 5152944,
+      "target": 17139312,
+      "kind": "jmp"
+    },
+    {
+      "src": 5153008,
+      "target": 17157552,
+      "kind": "jmp"
+    },
+    {
+      "src": 5153088,
+      "target": 17182320,
+      "kind": "jmp"
+    },
+    {
+      "src": 5153264,
+      "target": 17207632,
+      "kind": "jmp"
+    },
+    {
+      "src": 5153408,
+      "target": 17161904,
+      "kind": "jmp"
+    },
+    {
+      "src": 5154192,
+      "target": 17189696,
+      "kind": "jmp"
+    },
+    {
+      "src": 5154304,
+      "target": 17214208,
+      "kind": "jmp"
+    },
+    {
+      "src": 5154416,
+      "target": 17144896,
+      "kind": "jmp"
+    },
+    {
+      "src": 5154464,
+      "target": 17165952,
+      "kind": "jmp"
+    },
+    {
+      "src": 5154512,
+      "target": 17191136,
+      "kind": "jmp"
+    },
+    {
+      "src": 5154560,
+      "target": 17215808,
+      "kind": "jmp"
+    },
+    {
+      "src": 5154608,
+      "target": 17146016,
+      "kind": "jmp"
+    },
+    {
+      "src": 5154848,
+      "target": 17168464,
+      "kind": "jmp"
+    },
+    {
+      "src": 5154976,
+      "target": 17194544,
+      "kind": "jmp"
+    },
+    {
+      "src": 5155152,
+      "target": 17196016,
+      "kind": "jmp"
+    },
+    {
+      "src": 5155968,
+      "target": 17142272,
+      "kind": "jmp"
+    },
+    {
+      "src": 5156032,
+      "target": 17163696,
+      "kind": "jmp"
+    },
+    {
+      "src": 5159600,
+      "target": 17184512,
+      "kind": "jmp"
+    },
+    {
+      "src": 5159680,
+      "target": 17209760,
+      "kind": "jmp"
+    },
+    {
+      "src": 5159936,
+      "target": 17141856,
+      "kind": "jmp"
+    },
+    {
+      "src": 5160576,
+      "target": 17189392,
+      "kind": "jmp"
+    },
+    {
+      "src": 5160848,
+      "target": 17214400,
+      "kind": "jmp"
+    },
+    {
+      "src": 5160992,
+      "target": 17206160,
+      "kind": "jmp"
+    },
+    {
+      "src": 5161152,
+      "target": 17139376,
+      "kind": "jmp"
+    },
+    {
+      "src": 5161200,
+      "target": 17157984,
+      "kind": "jmp"
+    },
+    {
+      "src": 5161440,
+      "target": 17184992,
+      "kind": "jmp"
+    },
+    {
+      "src": 5162816,
+      "target": 17215856,
+      "kind": "jmp"
+    },
+    {
+      "src": 5164019,
+      "target": 12111235,
+      "kind": "call"
+    },
+    {
+      "src": 5165104,
+      "target": 17139136,
+      "kind": "jmp"
+    },
+    {
+      "src": 5165280,
+      "target": 17157840,
+      "kind": "jmp"
+    },
+    {
+      "src": 5166608,
+      "target": 17191008,
+      "kind": "jmp"
+    },
+    {
+      "src": 5166912,
+      "target": 17191472,
+      "kind": "jmp"
+    },
+    {
+      "src": 5167232,
+      "target": 17216144,
+      "kind": "jmp"
+    },
+    {
+      "src": 5169024,
+      "target": 17165824,
+      "kind": "jmp"
+    },
+    {
+      "src": 5169152,
+      "target": 17156928,
+      "kind": "jmp"
+    },
+    {
+      "src": 5169264,
+      "target": 17180992,
+      "kind": "jmp"
+    },
+    {
+      "src": 5169456,
+      "target": 17207552,
+      "kind": "jmp"
+    },
+    {
+      "src": 5169872,
+      "target": 17162160,
+      "kind": "jmp"
+    },
+    {
+      "src": 5170048,
+      "target": 17186864,
+      "kind": "jmp"
+    },
+    {
+      "src": 5170304,
+      "target": 17212528,
+      "kind": "jmp"
+    },
+    {
+      "src": 5170352,
+      "target": 17144032,
+      "kind": "jmp"
+    },
+    {
+      "src": 5174578,
+      "target": 12546746,
+      "kind": "jmp"
+    },
+    {
+      "src": 5214769,
+      "target": 15212814,
+      "kind": "jmp"
+    },
+    {
+      "src": 5226435,
+      "target": 12525220,
+      "kind": "call"
+    },
+    {
+      "src": 5241359,
+      "target": 16837013,
+      "kind": "call"
+    },
+    {
+      "src": 5255958,
+      "target": 14465702,
+      "kind": "jmp"
+    },
+    {
+      "src": 5280517,
+      "target": 11341965,
+      "kind": "jmp"
+    },
+    {
+      "src": 5285258,
+      "target": 8377975,
+      "kind": "jmp"
+    },
+    {
+      "src": 5292848,
+      "target": 16607757,
+      "kind": "call"
+    },
+    {
+      "src": 5311731,
+      "target": 12612616,
+      "kind": "call"
+    },
+    {
+      "src": 5311828,
+      "target": 12612697,
+      "kind": "call"
+    },
+    {
+      "src": 5337780,
+      "target": 9910800,
+      "kind": "jmp"
+    },
+    {
+      "src": 5388518,
+      "target": 12693115,
+      "kind": "call"
+    },
+    {
+      "src": 5388754,
+      "target": 12693323,
+      "kind": "call"
+    },
+    {
+      "src": 5423271,
+      "target": 9911855,
+      "kind": "jmp"
+    },
+    {
+      "src": 5620703,
+      "target": 12567527,
+      "kind": "jmp"
+    },
+    {
+      "src": 5645183,
+      "target": 14365317,
+      "kind": "call"
+    },
+    {
+      "src": 5694701,
+      "target": 10251508,
+      "kind": "call"
+    },
+    {
+      "src": 5756377,
+      "target": 13390945,
+      "kind": "call"
+    },
+    {
+      "src": 5812035,
+      "target": 10389580,
+      "kind": "jmp"
+    },
+    {
+      "src": 5882867,
+      "target": 13208552,
+      "kind": "call"
+    },
+    {
+      "src": 5883009,
+      "target": 13208710,
+      "kind": "call"
+    },
+    {
+      "src": 5996730,
+      "target": 12943668,
+      "kind": "call"
+    },
+    {
+      "src": 6014026,
+      "target": 9716178,
+      "kind": "jmp"
+    },
+    {
+      "src": 6043347,
+      "target": 15938649,
+      "kind": "call"
+    },
+    {
+      "src": 6052652,
+      "target": 10625588,
+      "kind": "call"
+    },
+    {
+      "src": 6066563,
+      "target": 13399920,
+      "kind": "call"
+    },
+    {
+      "src": 6066660,
+      "target": 13367529,
+      "kind": "call"
+    },
+    {
+      "src": 6078746,
+      "target": 13191687,
+      "kind": "call"
+    },
+    {
+      "src": 6091149,
+      "target": 10028922,
+      "kind": "call"
+    },
+    {
+      "src": 6183695,
+      "target": 12999552,
+      "kind": "call"
+    },
+    {
+      "src": 6184333,
+      "target": 13000190,
+      "kind": "call"
+    },
+    {
+      "src": 6193678,
+      "target": 16123170,
+      "kind": "call"
+    },
+    {
+      "src": 6213747,
+      "target": 12275451,
+      "kind": "call"
+    },
+    {
+      "src": 6215447,
+      "target": 12277151,
+      "kind": "call"
+    },
+    {
+      "src": 6216235,
+      "target": 12277939,
+      "kind": "call"
+    },
+    {
+      "src": 6217006,
+      "target": 12278710,
+      "kind": "call"
+    },
+    {
+      "src": 6221755,
+      "target": 12283459,
+      "kind": "call"
+    },
+    {
+      "src": 6224416,
+      "target": 12286120,
+      "kind": "call"
+    },
+    {
+      "src": 6225166,
+      "target": 12286870,
+      "kind": "call"
+    },
+    {
+      "src": 6229012,
+      "target": 12290716,
+      "kind": "call"
+    },
+    {
+      "src": 6230785,
+      "target": 12292489,
+      "kind": "call"
+    },
+    {
+      "src": 6232609,
+      "target": 12294313,
+      "kind": "call"
+    },
+    {
+      "src": 6234784,
+      "target": 12296488,
+      "kind": "call"
+    },
+    {
+      "src": 6239008,
+      "target": 12300712,
+      "kind": "call"
+    },
+    {
+      "src": 6239688,
+      "target": 12301392,
+      "kind": "call"
+    },
+    {
+      "src": 6284704,
+      "target": 10380964,
+      "kind": "call"
+    },
+    {
+      "src": 6327458,
+      "target": 9677968,
+      "kind": "call"
+    },
+    {
+      "src": 6430411,
+      "target": 16424877,
+      "kind": "jmp"
+    },
+    {
+      "src": 6430437,
+      "target": 15376327,
+      "kind": "jmp"
+    },
+    {
+      "src": 6430463,
+      "target": 15376353,
+      "kind": "jmp"
+    },
+    {
+      "src": 6430489,
+      "target": 15376379,
+      "kind": "jmp"
+    },
+    {
+      "src": 6537808,
+      "target": 15647428,
+      "kind": "call"
+    },
+    {
+      "src": 6615269,
+      "target": 16872697,
+      "kind": "call"
+    },
+    {
+      "src": 6621500,
+      "target": 15581248,
+      "kind": "call"
+    },
+    {
+      "src": 6659641,
+      "target": 15868493,
+      "kind": "call"
+    },
+    {
+      "src": 6686724,
+      "target": 9276424,
+      "kind": "call"
+    },
+    {
+      "src": 6730816,
+      "target": 9320516,
+      "kind": "call"
+    },
+    {
+      "src": 6751196,
+      "target": 16811504,
+      "kind": "call"
+    },
+    {
+      "src": 6758178,
+      "target": 15447392,
+      "kind": "call"
+    },
+    {
+      "src": 6873661,
+      "target": 16124753,
+      "kind": "call"
+    },
+    {
+      "src": 6930135,
+      "target": 15651689,
+      "kind": "call"
+    },
+    {
+      "src": 6932098,
+      "target": 16209046,
+      "kind": "call"
+    },
+    {
+      "src": 6949406,
+      "target": 15660196,
+      "kind": "call"
+    },
+    {
+      "src": 6972339,
+      "target": 16574919,
+      "kind": "call"
+    },
+    {
+      "src": 6984805,
+      "target": 12248402,
+      "kind": "call"
+    },
+    {
+      "src": 7004872,
+      "target": 8679258,
+      "kind": "call"
+    },
+    {
+      "src": 7005277,
+      "target": 8679663,
+      "kind": "call"
+    },
+    {
+      "src": 7056056,
+      "target": 13937297,
+      "kind": "jmp"
+    }
+  ],
+  "securom_targets": [
+    8377975,
+    8679258,
+    8679663,
+    9238704,
+    9276424,
+    9320516,
+    9677968,
+    9716178,
+    9910800,
+    9911855,
+    10028922,
+    10251508,
+    10380964,
+    10389580,
+    10625588,
+    11341965,
+    11433279,
+    11433805,
+    11435456,
+    11435540,
+    11435686,
+    11686274,
+    12111235,
+    12115865,
+    12248402,
+    12275451,
+    12277151,
+    12277939,
+    12278710,
+    12283459,
+    12286120,
+    12286870,
+    12290716,
+    12292489,
+    12294313,
+    12296488,
+    12300712,
+    12301392,
+    12525220,
+    12546746,
+    12567527,
+    12612616,
+    12612697,
+    12693115,
+    12693323,
+    12943668,
+    12968589,
+    12999552,
+    13000190,
+    13191687,
+    13208552,
+    13208710,
+    13274820,
+    13367529,
+    13390945,
+    13398929,
+    13399920,
+    13450914,
+    13470020,
+    13502006,
+    13637566,
+    13671930,
+    13674282,
+    13937297,
+    13975672,
+    14339626,
+    14365317,
+    14465702,
+    15212814,
+    15287808,
+    15345422,
+    15376327,
+    15376353,
+    15376379,
+    15447392,
+    15476286,
+    15581248,
+    15647428,
+    15651689,
+    15660196,
+    15868493,
+    15938649,
+    16123170,
+    16124753,
+    16202791,
+    16209046,
+    16424877,
+    16574919,
+    16607757,
+    16811504,
+    16837013,
+    16872697,
+    17056116,
+    17056245,
+    17056373,
+    17056501,
+    17056629,
+    17056757,
+    17056885,
+    17057013,
+    17057126,
+    17057243,
+    17069726,
+    17133728,
+    17133920,
+    17134000,
+    17134080,
+    17134128,
+    17134256,
+    17134336,
+    17134368,
+    17134448,
+    17134496,
+    17134640,
+    17134736,
+    17134848,
+    17134912,
+    17134960,
+    17135040,
+    17135088,
+    17135184,
+    17135408,
+    17135712,
+    17135776,
+    17135856,
+    17136128,
+    17136272,
+    17136592,
+    17136640,
+    17136752,
+    17136816,
+    17136864,
+    17137008,
+    17137056,
+    17137488,
+    17137968,
+    17138144,
+    17138208,
+    17138640,
+    17138768,
+    17138880,
+    17138976,
+    17139024,
+    17139136,
+    17139312,
+    17139376,
+    17139424,
+    17139536,
+    17139600,
+    17139696,
+    17140080,
+    17140144,
+    17140448,
+    17140544,
+    17140944,
+    17141008,
+    17141136,
+    17141264,
+    17141440,
+    17141488,
+    17141664,
+    17141856,
+    17141984,
+    17142160,
+    17142272,
+    17142336,
+    17142384,
+    17142768,
+    17142864,
+    17142976,
+    17143216,
+    17143472,
+    17143680,
+    17143728,
+    17143805,
+    17143984,
+    17144032,
+    17144096,
+    17144176,
+    17144592,
+    17144640,
+    17144768,
+    17144800,
+    17144896,
+    17144944,
+    17145056,
+    17145168,
+    17145216,
+    17145264,
+    17146016,
+    17146064,
+    17146224,
+    17146336,
+    17146592,
+    17146960,
+    17147200,
+    17147275,
+    17147312,
+    17147480,
+    17147808,
+    17147872,
+    17148000,
+    17148080,
+    17148176,
+    17148336,
+    17148416,
+    17148448,
+    17148576,
+    17149376,
+    17149552,
+    17149584,
+    17149632,
+    17149696,
+    17150000,
+    17150144,
+    17150224,
+    17150304,
+    17150368,
+    17150784,
+    17150944,
+    17151056,
+    17151120,
+    17151232,
+    17151296,
+    17151344,
+    17151392,
+    17151488,
+    17151712,
+    17152592,
+    17152800,
+    17153696,
+    17154032,
+    17154208,
+    17154368,
+    17154480,
+    17154512,
+    17154576,
+    17154672,
+    17154784,
+    17155088,
+    17155120,
+    17155200,
+    17155280,
+    17155376,
+    17155504,
+    17155776,
+    17155888,
+    17156048,
+    17156352,
+    17156592,
+    17156752,
+    17156928,
+    17157040,
+    17157552,
+    17157632,
+    17157840,
+    17157984,
+    17158224,
+    17159568,
+    17159808,
+    17159952,
+    17160016,
+    17160336,
+    17160400,
+    17160720,
+    17160976,
+    17161184,
+    17161344,
+    17161680,
+    17161760,
+    17161856,
+    17161904,
+    17162160,
+    17162352,
+    17162448,
+    17162768,
+    17162928,
+    17163376,
+    17163696,
+    17163744,
+    17163904,
+    17164208,
+    17164272,
+    17164944,
+    17165072,
+    17165200,
+    17165312,
+    17165392,
+    17165440,
+    17165568,
+    17165648,
+    17165728,
+    17165792,
+    17165824,
+    17165952,
+    17166000,
+    17166080,
+    17166160,
+    17166256,
+    17166400,
+    17166656,
+    17166720,
+    17166752,
+    17166848,
+    17166880,
+    17167008,
+    17167216,
+    17167408,
+    17167536,
+    17168272,
+    17168464,
+    17168608,
+    17168720,
+    17168784,
+    17168880,
+    17168992,
+    17169104,
+    17169136,
+    17169184,
+    17169344,
+    17169536,
+    17169600,
+    17170688,
+    17170800,
+    17170992,
+    17171152,
+    17171232,
+    17171456,
+    17171488,
+    17172000,
+    17172096,
+    17172192,
+    17172976,
+    17173104,
+    17173264,
+    17173328,
+    17173520,
+    17173568,
+    17173616,
+    17173728,
+    17173824,
+    17173952,
+    17174016,
+    17174256,
+    17174320,
+    17174416,
+    17174464,
+    17174560,
+    17174592,
+    17174656,
+    17175040,
+    17175200,
+    17175344,
+    17175424,
+    17175696,
+    17175760,
+    17175968,
+    17176304,
+    17176592,
+    17176688,
+    17176752,
+    17176960,
+    17177104,
+    17177168,
+    17177376,
+    17177456,
+    17178368,
+    17178400,
+    17178448,
+    17178528,
+    17178576,
+    17178672,
+    17178768,
+    17178848,
+    17178896,
+    17179056,
+    17179680,
+    17179728,
+    17179920,
+    17180096,
+    17180288,
+    17180416,
+    17180528,
+    17180736,
+    17180816,
+    17180944,
+    17180992,
+    17181216,
+    17181264,
+    17181344,
+    17181504,
+    17181696,
+    17181824,
+    17181856,
+    17181936,
+    17182000,
+    17182032,
+    17182176,
+    17182272,
+    17182320,
+    17182384,
+    17183072,
+    17184288,
+    17184512,
+    17184592,
+    17184992,
+    17185104,
+    17185264,
+    17185344,
+    17185584,
+    17185712,
+    17185920,
+    17185968,
+    17186192,
+    17186336,
+    17186464,
+    17186528,
+    17186640,
+    17186816,
+    17186864,
+    17187136,
+    17187216,
+    17187392,
+    17187744,
+    17187968,
+    17188288,
+    17188544,
+    17188608,
+    17189104,
+    17189296,
+    17189328,
+    17189392,
+    17189696,
+    17189808,
+    17190096,
+    17190256,
+    17190720,
+    17190928,
+    17191008,
+    17191136,
+    17191184,
+    17191264,
+    17191392,
+    17191472,
+    17191616,
+    17191808,
+    17191872,
+    17192016,
+    17192064,
+    17192112,
+    17192224,
+    17192416,
+    17192624,
+    17192768,
+    17193904,
+    17194448,
+    17194544,
+    17194752,
+    17194816,
+    17194960,
+    17195248,
+    17195360,
+    17195504,
+    17195856,
+    17195952,
+    17196016,
+    17196048,
+    17196336,
+    17196448,
+    17196560,
+    17196672,
+    17196704,
+    17196816,
+    17196896,
+    17197088,
+    17197168,
+    17197296,
+    17197376,
+    17197504,
+    17197552,
+    17197680,
+    17198016,
+    17198048,
+    17198176,
+    17198320,
+    17198496,
+    17198800,
+    17198896,
+    17199024,
+    17199760,
+    17199856,
+    17199952,
+    17200320,
+    17200464,
+    17200608,
+    17200688,
+    17200768,
+    17200896,
+    17201216,
+    17201280,
+    17201488,
+    17201552,
+    17201600,
+    17201696,
+    17202192,
+    17202800,
+    17203056,
+    17203248,
+    17203392,
+    17203664,
+    17203728,
+    17204304,
+    17204432,
+    17204512,
+    17204544,
+    17205312,
+    17205424,
+    17205520,
+    17205904,
+    17206016,
+    17206096,
+    17206160,
+    17206352,
+    17206480,
+    17206720,
+    17206864,
+    17206944,
+    17207024,
+    17207184,
+    17207232,
+    17207344,
+    17207552,
+    17207632,
+    17207776,
+    17207856,
+    17208000,
+    17208448,
+    17208624,
+    17208688,
+    17208800,
+    17208960,
+    17209072,
+    17209760,
+    17210016,
+    17210480,
+    17210704,
+    17210752,
+    17210928,
+    17211184,
+    17211312,
+    17211552,
+    17211664,
+    17211728,
+    17211760,
+    17211824,
+    17211920,
+    17212000,
+    17212224,
+    17212288,
+    17212352,
+    17212432,
+    17212528,
+    17212576,
+    17212768,
+    17212848,
+    17213200,
+    17213504,
+    17213600,
+    17213680,
+    17213888,
+    17214048,
+    17214128,
+    17214208,
+    17214320,
+    17214400,
+    17214576,
+    17214640,
+    17214848,
+    17214992,
+    17215056,
+    17215376,
+    17215776,
+    17215808,
+    17215856,
+    17215968,
+    17216112,
+    17216144,
+    17216288,
+    17216416,
+    17216448,
+    17216592,
+    17216752,
+    17216832,
+    17216880,
+    17217008,
+    17217504,
+    17217584,
+    17217648,
+    17217680,
+    17217760,
+    17218080,
+    17218208,
+    17218352,
+    17218384,
+    17218592,
+    17219264,
+    17224858
+  ],
+  "iat": [
+    {
+      "va": 7114752,
+      "dll": "advapi32.dll",
+      "name": "RegOpenKeyA",
+      "ordinal": 0,
+      "label": "advapi32::RegOpenKeyA"
+    },
+    {
+      "va": 7114756,
+      "dll": "advapi32.dll",
+      "name": "RegSetValueExA",
+      "ordinal": 0,
+      "label": "advapi32::RegSetValueExA"
+    },
+    {
+      "va": 7114760,
+      "dll": "advapi32.dll",
+      "name": "RegQueryValueExA",
+      "ordinal": 0,
+      "label": "advapi32::RegQueryValueExA"
+    },
+    {
+      "va": 7114764,
+      "dll": "advapi32.dll",
+      "name": "RegCreateKeyExA",
+      "ordinal": 0,
+      "label": "advapi32::RegCreateKeyExA"
+    },
+    {
+      "va": 7114768,
+      "dll": "advapi32.dll",
+      "name": "RegOpenKeyExA",
+      "ordinal": 0,
+      "label": "advapi32::RegOpenKeyExA"
+    },
+    {
+      "va": 7114772,
+      "dll": "advapi32.dll",
+      "name": "RegCloseKey",
+      "ordinal": 0,
+      "label": "advapi32::RegCloseKey"
+    },
+    {
+      "va": 7114780,
+      "dll": "dinput8.dll",
+      "name": "DirectInput8Create",
+      "ordinal": 0,
+      "label": "dinput8::DirectInput8Create"
+    },
+    {
+      "va": 7114812,
+      "dll": "gdi32.dll",
+      "name": "GetStockObject",
+      "ordinal": 0,
+      "label": "gdi32::GetStockObject"
+    },
+    {
+      "va": 7114816,
+      "dll": "gdi32.dll",
+      "name": "DeleteObject",
+      "ordinal": 0,
+      "label": "gdi32::DeleteObject"
+    },
+    {
+      "va": 7114824,
+      "dll": "kernel32.dll",
+      "name": "InterlockedCompareExchange",
+      "ordinal": 0,
+      "label": "kernel32::InterlockedCompareExchange"
+    },
+    {
+      "va": 7114828,
+      "dll": "kernel32.dll",
+      "name": "UnmapViewOfFile",
+      "ordinal": 0,
+      "label": "kernel32::UnmapViewOfFile"
+    },
+    {
+      "va": 7114832,
+      "dll": "kernel32.dll",
+      "name": "CreateFileW",
+      "ordinal": 0,
+      "label": "kernel32::CreateFileW"
+    },
+    {
+      "va": 7114836,
+      "dll": "kernel32.dll",
+      "name": "SetEnvironmentVariableA",
+      "ordinal": 0,
+      "label": "kernel32::SetEnvironmentVariableA"
+    },
+    {
+      "va": 7114840,
+      "dll": "kernel32.dll",
+      "name": "CompareStringW",
+      "ordinal": 0,
+      "label": "kernel32::CompareStringW"
+    },
+    {
+      "va": 7114844,
+      "dll": "kernel32.dll",
+      "name": "CompareStringA",
+      "ordinal": 0,
+      "label": "kernel32::CompareStringA"
+    },
+    {
+      "va": 7114848,
+      "dll": "kernel32.dll",
+      "name": "GetLocaleInfoW",
+      "ordinal": 0,
+      "label": "kernel32::GetLocaleInfoW"
+    },
+    {
+      "va": 7114852,
+      "dll": "kernel32.dll",
+      "name": "SetEndOfFile",
+      "ordinal": 0,
+      "label": "kernel32::SetEndOfFile"
+    },
+    {
+      "va": 7114856,
+      "dll": "kernel32.dll",
+      "name": "FlushFileBuffers",
+      "ordinal": 0,
+      "label": "kernel32::FlushFileBuffers"
+    },
+    {
+      "va": 7114860,
+      "dll": "kernel32.dll",
+      "name": "IsValidCodePage",
+      "ordinal": 0,
+      "label": "kernel32::IsValidCodePage"
+    },
+    {
+      "va": 7114864,
+      "dll": "kernel32.dll",
+      "name": "IsValidLocale",
+      "ordinal": 0,
+      "label": "kernel32::IsValidLocale"
+    },
+    {
+      "va": 7114868,
+      "dll": "kernel32.dll",
+      "name": "EnumSystemLocalesA",
+      "ordinal": 0,
+      "label": "kernel32::EnumSystemLocalesA"
+    },
+    {
+      "va": 7114872,
+      "dll": "kernel32.dll",
+      "name": "GetUserDefaultLCID",
+      "ordinal": 0,
+      "label": "kernel32::GetUserDefaultLCID"
+    },
+    {
+      "va": 7114876,
+      "dll": "kernel32.dll",
+      "name": "GetProcessHeap",
+      "ordinal": 0,
+      "label": "kernel32::GetProcessHeap"
+    },
+    {
+      "va": 7114880,
+      "dll": "kernel32.dll",
+      "name": "GetStringTypeW",
+      "ordinal": 0,
+      "label": "kernel32::GetStringTypeW"
+    },
+    {
+      "va": 7114884,
+      "dll": "kernel32.dll",
+      "name": "GetStringTypeA",
+      "ordinal": 0,
+      "label": "kernel32::GetStringTypeA"
+    },
+    {
+      "va": 7114888,
+      "dll": "kernel32.dll",
+      "name": "RtlUnwind",
+      "ordinal": 0,
+      "label": "kernel32::RtlUnwind"
+    },
+    {
+      "va": 7114892,
+      "dll": "kernel32.dll",
+      "name": "GetCPInfo",
+      "ordinal": 0,
+      "label": "kernel32::GetCPInfo"
+    },
+    {
+      "va": 7114896,
+      "dll": "kernel32.dll",
+      "name": "GetFullPathNameA",
+      "ordinal": 0,
+      "label": "kernel32::GetFullPathNameA"
+    },
+    {
+      "va": 7114900,
+      "dll": "kernel32.dll",
+      "name": "SetStdHandle",
+      "ordinal": 0,
+      "label": "kernel32::SetStdHandle"
+    },
+    {
+      "va": 7114904,
+      "dll": "kernel32.dll",
+      "name": "VirtualQuery",
+      "ordinal": 0,
+      "label": "kernel32::VirtualQuery"
+    },
+    {
+      "va": 7114908,
+      "dll": "kernel32.dll",
+      "name": "GetSystemInfo",
+      "ordinal": 0,
+      "label": "kernel32::GetSystemInfo"
+    },
+    {
+      "va": 7114912,
+      "dll": "kernel32.dll",
+      "name": "VirtualProtect",
+      "ordinal": 0,
+      "label": "kernel32::VirtualProtect"
+    },
+    {
+      "va": 7114916,
+      "dll": "kernel32.dll",
+      "name": "LCMapStringW",
+      "ordinal": 0,
+      "label": "kernel32::LCMapStringW"
+    },
+    {
+      "va": 7114920,
+      "dll": "kernel32.dll",
+      "name": "LCMapStringA",
+      "ordinal": 0,
+      "label": "kernel32::LCMapStringA"
+    },
+    {
+      "va": 7114924,
+      "dll": "kernel32.dll",
+      "name": "IsBadWritePtr",
+      "ordinal": 0,
+      "label": "kernel32::IsBadWritePtr"
+    },
+    {
+      "va": 7114928,
+      "dll": "kernel32.dll",
+      "name": "VirtualAlloc",
+      "ordinal": 0,
+      "label": "kernel32::VirtualAlloc"
+    },
+    {
+      "va": 7114932,
+      "dll": "kernel32.dll",
+      "name": "VirtualFree",
+      "ordinal": 0,
+      "label": "kernel32::VirtualFree"
+    },
+    {
+      "va": 7114936,
+      "dll": "kernel32.dll",
+      "name": "SetHandleCount",
+      "ordinal": 0,
+      "label": "kernel32::SetHandleCount"
+    },
+    {
+      "va": 7114940,
+      "dll": "kernel32.dll",
+      "name": "GetEnvironmentStringsW",
+      "ordinal": 0,
+      "label": "kernel32::GetEnvironmentStringsW"
+    },
+    {
+      "va": 7114944,
+      "dll": "kernel32.dll",
+      "name": "WideCharToMultiByte",
+      "ordinal": 0,
+      "label": "kernel32::WideCharToMultiByte"
+    },
+    {
+      "va": 7114948,
+      "dll": "kernel32.dll",
+      "name": "FreeEnvironmentStringsW",
+      "ordinal": 0,
+      "label": "kernel32::FreeEnvironmentStringsW"
+    },
+    {
+      "va": 7114952,
+      "dll": "kernel32.dll",
+      "name": "GetEnvironmentStrings",
+      "ordinal": 0,
+      "label": "kernel32::GetEnvironmentStrings"
+    },
+    {
+      "va": 7114956,
+      "dll": "kernel32.dll",
+      "name": "FreeEnvironmentStringsA",
+      "ordinal": 0,
+      "label": "kernel32::FreeEnvironmentStringsA"
+    },
+    {
+      "va": 7114960,
+      "dll": "kernel32.dll",
+      "name": "UnhandledExceptionFilter",
+      "ordinal": 0,
+      "label": "kernel32::UnhandledExceptionFilter"
+    },
+    {
+      "va": 7114964,
+      "dll": "kernel32.dll",
+      "name": "GetModuleFileNameA",
+      "ordinal": 0,
+      "label": "kernel32::GetModuleFileNameA"
+    },
+    {
+      "va": 7114968,
+      "dll": "kernel32.dll",
+      "name": "GetStdHandle",
+      "ordinal": 0,
+      "label": "kernel32::GetStdHandle"
+    },
+    {
+      "va": 7114972,
+      "dll": "kernel32.dll",
+      "name": "TlsGetValue",
+      "ordinal": 0,
+      "label": "kernel32::TlsGetValue"
+    },
+    {
+      "va": 7114976,
+      "dll": "kernel32.dll",
+      "name": "TlsSetValue",
+      "ordinal": 0,
+      "label": "kernel32::TlsSetValue"
+    },
+    {
+      "va": 7114980,
+      "dll": "kernel32.dll",
+      "name": "TlsFree",
+      "ordinal": 0,
+      "label": "kernel32::TlsFree"
+    },
+    {
+      "va": 7114984,
+      "dll": "kernel32.dll",
+      "name": "SetLastError",
+      "ordinal": 0,
+      "label": "kernel32::SetLastError"
+    },
+    {
+      "va": 7114988,
+      "dll": "kernel32.dll",
+      "name": "lstrcmpiA",
+      "ordinal": 0,
+      "label": "kernel32::lstrcmpiA"
+    },
+    {
+      "va": 7114992,
+      "dll": "kernel32.dll",
+      "name": "GetOEMCP",
+      "ordinal": 0,
+      "label": "kernel32::GetOEMCP"
+    },
+    {
+      "va": 7114996,
+      "dll": "kernel32.dll",
+      "name": "TlsAlloc",
+      "ordinal": 0,
+      "label": "kernel32::TlsAlloc"
+    },
+    {
+      "va": 7115000,
+      "dll": "kernel32.dll",
+      "name": "IsProcessorFeaturePresent",
+      "ordinal": 0,
+      "label": "kernel32::IsProcessorFeaturePresent"
+    },
+    {
+      "va": 7115004,
+      "dll": "kernel32.dll",
+      "name": "GetLastError",
+      "ordinal": 0,
+      "label": "kernel32::GetLastError"
+    },
+    {
+      "va": 7115008,
+      "dll": "kernel32.dll",
+      "name": "IsBadReadPtr",
+      "ordinal": 0,
+      "label": "kernel32::IsBadReadPtr"
+    },
+    {
+      "va": 7115012,
+      "dll": "kernel32.dll",
+      "name": "CreateFileA",
+      "ordinal": 0,
+      "label": "kernel32::CreateFileA"
+    },
+    {
+      "va": 7115016,
+      "dll": "kernel32.dll",
+      "name": "GetFileSize",
+      "ordinal": 0,
+      "label": "kernel32::GetFileSize"
+    },
+    {
+      "va": 7115020,
+      "dll": "kernel32.dll",
+      "name": "CloseHandle",
+      "ordinal": 0,
+      "label": "kernel32::CloseHandle"
+    },
+    {
+      "va": 7115024,
+      "dll": "kernel32.dll",
+      "name": "GetLocalTime",
+      "ordinal": 0,
+      "label": "kernel32::GetLocalTime"
+    },
+    {
+      "va": 7115028,
+      "dll": "kernel32.dll",
+      "name": "SetFilePointer",
+      "ordinal": 0,
+      "label": "kernel32::SetFilePointer"
+    },
+    {
+      "va": 7115032,
+      "dll": "kernel32.dll",
+      "name": "WriteFile",
+      "ordinal": 0,
+      "label": "kernel32::WriteFile"
+    },
+    {
+      "va": 7115036,
+      "dll": "kernel32.dll",
+      "name": "ReadFile",
+      "ordinal": 0,
+      "label": "kernel32::ReadFile"
+    },
+    {
+      "va": 7115040,
+      "dll": "kernel32.dll",
+      "name": "CreateDirectoryA",
+      "ordinal": 0,
+      "label": "kernel32::CreateDirectoryA"
+    },
+    {
+      "va": 7115044,
+      "dll": "kernel32.dll",
+      "name": "FindFirstFileA",
+      "ordinal": 0,
+      "label": "kernel32::FindFirstFileA"
+    },
+    {
+      "va": 7115048,
+      "dll": "kernel32.dll",
+      "name": "FindClose",
+      "ordinal": 0,
+      "label": "kernel32::FindClose"
+    },
+    {
+      "va": 7115052,
+      "dll": "kernel32.dll",
+      "name": "FindNextFileA",
+      "ordinal": 0,
+      "label": "kernel32::FindNextFileA"
+    },
+    {
+      "va": 7115056,
+      "dll": "kernel32.dll",
+      "name": "RemoveDirectoryA",
+      "ordinal": 0,
+      "label": "kernel32::RemoveDirectoryA"
+    },
+    {
+      "va": 7115060,
+      "dll": "kernel32.dll",
+      "name": "DeleteFileA",
+      "ordinal": 0,
+      "label": "kernel32::DeleteFileA"
+    },
+    {
+      "va": 7115064,
+      "dll": "kernel32.dll",
+      "name": "GlobalMemoryStatus",
+      "ordinal": 0,
+      "label": "kernel32::GlobalMemoryStatus"
+    },
+    {
+      "va": 7115068,
+      "dll": "kernel32.dll",
+      "name": "Sleep",
+      "ordinal": 0,
+      "label": "kernel32::Sleep"
+    },
+    {
+      "va": 7115072,
+      "dll": "kernel32.dll",
+      "name": "OutputDebugStringA",
+      "ordinal": 0,
+      "label": "kernel32::OutputDebugStringA"
+    },
+    {
+      "va": 7115076,
+      "dll": "kernel32.dll",
+      "name": "QueryPerformanceCounter",
+      "ordinal": 0,
+      "label": "kernel32::QueryPerformanceCounter"
+    },
+    {
+      "va": 7115080,
+      "dll": "kernel32.dll",
+      "name": "WaitForSingleObject",
+      "ordinal": 0,
+      "label": "kernel32::WaitForSingleObject"
+    },
+    {
+      "va": 7115084,
+      "dll": "kernel32.dll",
+      "name": "GetTickCount",
+      "ordinal": 0,
+      "label": "kernel32::GetTickCount"
+    },
+    {
+      "va": 7115088,
+      "dll": "kernel32.dll",
+      "name": "InitializeCriticalSection",
+      "ordinal": 0,
+      "label": "kernel32::InitializeCriticalSection"
+    },
+    {
+      "va": 7115092,
+      "dll": "kernel32.dll",
+      "name": "LeaveCriticalSection",
+      "ordinal": 0,
+      "label": "kernel32::LeaveCriticalSection"
+    },
+    {
+      "va": 7115096,
+      "dll": "kernel32.dll",
+      "name": "EnterCriticalSection",
+      "ordinal": 0,
+      "label": "kernel32::EnterCriticalSection"
+    },
+    {
+      "va": 7115100,
+      "dll": "kernel32.dll",
+      "name": "QueryPerformanceFrequency",
+      "ordinal": 0,
+      "label": "kernel32::QueryPerformanceFrequency"
+    },
+    {
+      "va": 7115104,
+      "dll": "kernel32.dll",
+      "name": "DeleteCriticalSection",
+      "ordinal": 0,
+      "label": "kernel32::DeleteCriticalSection"
+    },
+    {
+      "va": 7115108,
+      "dll": "kernel32.dll",
+      "name": "CreateThread",
+      "ordinal": 0,
+      "label": "kernel32::CreateThread"
+    },
+    {
+      "va": 7115112,
+      "dll": "kernel32.dll",
+      "name": "GetTempPathA",
+      "ordinal": 0,
+      "label": "kernel32::GetTempPathA"
+    },
+    {
+      "va": 7115116,
+      "dll": "kernel32.dll",
+      "name": "GetModuleHandleA",
+      "ordinal": 0,
+      "label": "kernel32::GetModuleHandleA"
+    },
+    {
+      "va": 7115120,
+      "dll": "kernel32.dll",
+      "name": "GetCurrentProcessId",
+      "ordinal": 0,
+      "label": "kernel32::GetCurrentProcessId"
+    },
+    {
+      "va": 7115124,
+      "dll": "kernel32.dll",
+      "name": "SetEvent",
+      "ordinal": 0,
+      "label": "kernel32::SetEvent"
+    },
+    {
+      "va": 7115128,
+      "dll": "kernel32.dll",
+      "name": "CreateEventA",
+      "ordinal": 0,
+      "label": "kernel32::CreateEventA"
+    },
+    {
+      "va": 7115132,
+      "dll": "kernel32.dll",
+      "name": "ResetEvent",
+      "ordinal": 0,
+      "label": "kernel32::ResetEvent"
+    },
+    {
+      "va": 7115136,
+      "dll": "kernel32.dll",
+      "name": "GetCurrentThreadId",
+      "ordinal": 0,
+      "label": "kernel32::GetCurrentThreadId"
+    },
+    {
+      "va": 7115140,
+      "dll": "kernel32.dll",
+      "name": "ResumeThread",
+      "ordinal": 0,
+      "label": "kernel32::ResumeThread"
+    },
+    {
+      "va": 7115144,
+      "dll": "kernel32.dll",
+      "name": "CreateMutexA",
+      "ordinal": 0,
+      "label": "kernel32::CreateMutexA"
+    },
+    {
+      "va": 7115148,
+      "dll": "kernel32.dll",
+      "name": "GetUserDefaultLangID",
+      "ordinal": 0,
+      "label": "kernel32::GetUserDefaultLangID"
+    },
+    {
+      "va": 7115152,
+      "dll": "kernel32.dll",
+      "name": "GetExitCodeProcess",
+      "ordinal": 0,
+      "label": "kernel32::GetExitCodeProcess"
+    },
+    {
+      "va": 7115156,
+      "dll": "kernel32.dll",
+      "name": "CreateProcessA",
+      "ordinal": 0,
+      "label": "kernel32::CreateProcessA"
+    },
+    {
+      "va": 7115160,
+      "dll": "kernel32.dll",
+      "name": "GetCurrentProcess",
+      "ordinal": 0,
+      "label": "kernel32::GetCurrentProcess"
+    },
+    {
+      "va": 7115164,
+      "dll": "kernel32.dll",
+      "name": "GetCurrentThread",
+      "ordinal": 0,
+      "label": "kernel32::GetCurrentThread"
+    },
+    {
+      "va": 7115168,
+      "dll": "kernel32.dll",
+      "name": "GetProcessAffinityMask",
+      "ordinal": 0,
+      "label": "kernel32::GetProcessAffinityMask"
+    },
+    {
+      "va": 7115172,
+      "dll": "kernel32.dll",
+      "name": "SetThreadAffinityMask",
+      "ordinal": 0,
+      "label": "kernel32::SetThreadAffinityMask"
+    },
+    {
+      "va": 7115176,
+      "dll": "kernel32.dll",
+      "name": "SetUnhandledExceptionFilter",
+      "ordinal": 0,
+      "label": "kernel32::SetUnhandledExceptionFilter"
+    },
+    {
+      "va": 7115180,
+      "dll": "kernel32.dll",
+      "name": "GetCurrentDirectoryA",
+      "ordinal": 0,
+      "label": "kernel32::GetCurrentDirectoryA"
+    },
+    {
+      "va": 7115184,
+      "dll": "kernel32.dll",
+      "name": "HeapAlloc",
+      "ordinal": 0,
+      "label": "kernel32::HeapAlloc"
+    },
+    {
+      "va": 7115188,
+      "dll": "kernel32.dll",
+      "name": "HeapFree",
+      "ordinal": 0,
+      "label": "kernel32::HeapFree"
+    },
+    {
+      "va": 7115192,
+      "dll": "kernel32.dll",
+      "name": "HeapDestroy",
+      "ordinal": 0,
+      "label": "kernel32::HeapDestroy"
+    },
+    {
+      "va": 7115196,
+      "dll": "kernel32.dll",
+      "name": "HeapCreate",
+      "ordinal": 0,
+      "label": "kernel32::HeapCreate"
+    },
+    {
+      "va": 7115200,
+      "dll": "kernel32.dll",
+      "name": "HeapSize",
+      "ordinal": 0,
+      "label": "kernel32::HeapSize"
+    },
+    {
+      "va": 7115204,
+      "dll": "kernel32.dll",
+      "name": "LocalAlloc",
+      "ordinal": 0,
+      "label": "kernel32::LocalAlloc"
+    },
+    {
+      "va": 7115208,
+      "dll": "kernel32.dll",
+      "name": "FreeLibrary",
+      "ordinal": 0,
+      "label": "kernel32::FreeLibrary"
+    },
+    {
+      "va": 7115212,
+      "dll": "kernel32.dll",
+      "name": "LoadLibraryA",
+      "ordinal": 0,
+      "label": "kernel32::LoadLibraryA"
+    },
+    {
+      "va": 7115216,
+      "dll": "kernel32.dll",
+      "name": "GetProcAddress",
+      "ordinal": 0,
+      "label": "kernel32::GetProcAddress"
+    },
+    {
+      "va": 7115220,
+      "dll": "kernel32.dll",
+      "name": "lstrlenA",
+      "ordinal": 0,
+      "label": "kernel32::lstrlenA"
+    },
+    {
+      "va": 7115224,
+      "dll": "kernel32.dll",
+      "name": "GetLocaleInfoA",
+      "ordinal": 0,
+      "label": "kernel32::GetLocaleInfoA"
+    },
+    {
+      "va": 7115228,
+      "dll": "kernel32.dll",
+      "name": "GetACP",
+      "ordinal": 0,
+      "label": "kernel32::GetACP"
+    },
+    {
+      "va": 7115232,
+      "dll": "kernel32.dll",
+      "name": "MultiByteToWideChar",
+      "ordinal": 0,
+      "label": "kernel32::MultiByteToWideChar"
+    },
+    {
+      "va": 7115236,
+      "dll": "kernel32.dll",
+      "name": "RaiseException",
+      "ordinal": 0,
+      "label": "kernel32::RaiseException"
+    },
+    {
+      "va": 7115240,
+      "dll": "kernel32.dll",
+      "name": "InterlockedExchange",
+      "ordinal": 0,
+      "label": "kernel32::InterlockedExchange"
+    },
+    {
+      "va": 7115244,
+      "dll": "kernel32.dll",
+      "name": "GetThreadLocale",
+      "ordinal": 0,
+      "label": "kernel32::GetThreadLocale"
+    },
+    {
+      "va": 7115248,
+      "dll": "kernel32.dll",
+      "name": "GetVersionExA",
+      "ordinal": 0,
+      "label": "kernel32::GetVersionExA"
+    },
+    {
+      "va": 7115252,
+      "dll": "kernel32.dll",
+      "name": "CreateFileMappingA",
+      "ordinal": 0,
+      "label": "kernel32::CreateFileMappingA"
+    },
+    {
+      "va": 7115256,
+      "dll": "kernel32.dll",
+      "name": "MapViewOfFile",
+      "ordinal": 0,
+      "label": "kernel32::MapViewOfFile"
+    },
+    {
+      "va": 7115260,
+      "dll": "kernel32.dll",
+      "name": "GetStartupInfoA",
+      "ordinal": 0,
+      "label": "kernel32::GetStartupInfoA"
+    },
+    {
+      "va": 7115264,
+      "dll": "kernel32.dll",
+      "name": "GetCommandLineA",
+      "ordinal": 0,
+      "label": "kernel32::GetCommandLineA"
+    },
+    {
+      "va": 7115268,
+      "dll": "kernel32.dll",
+      "name": "HeapReAlloc",
+      "ordinal": 0,
+      "label": "kernel32::HeapReAlloc"
+    },
+    {
+      "va": 7115272,
+      "dll": "kernel32.dll",
+      "name": "GetSystemTimeAsFileTime",
+      "ordinal": 0,
+      "label": "kernel32::GetSystemTimeAsFileTime"
+    },
+    {
+      "va": 7115276,
+      "dll": "kernel32.dll",
+      "name": "FileTimeToSystemTime",
+      "ordinal": 0,
+      "label": "kernel32::FileTimeToSystemTime"
+    },
+    {
+      "va": 7115280,
+      "dll": "kernel32.dll",
+      "name": "FileTimeToLocalFileTime",
+      "ordinal": 0,
+      "label": "kernel32::FileTimeToLocalFileTime"
+    },
+    {
+      "va": 7115284,
+      "dll": "kernel32.dll",
+      "name": "GetFileInformationByHandle",
+      "ordinal": 0,
+      "label": "kernel32::GetFileInformationByHandle"
+    },
+    {
+      "va": 7115288,
+      "dll": "kernel32.dll",
+      "name": "PeekNamedPipe",
+      "ordinal": 0,
+      "label": "kernel32::PeekNamedPipe"
+    },
+    {
+      "va": 7115292,
+      "dll": "kernel32.dll",
+      "name": "GetFileType",
+      "ordinal": 0,
+      "label": "kernel32::GetFileType"
+    },
+    {
+      "va": 7115296,
+      "dll": "kernel32.dll",
+      "name": "ExitProcess",
+      "ordinal": 0,
+      "label": "kernel32::ExitProcess"
+    },
+    {
+      "va": 7115300,
+      "dll": "kernel32.dll",
+      "name": "TerminateProcess",
+      "ordinal": 0,
+      "label": "kernel32::TerminateProcess"
+    },
+    {
+      "va": 7115304,
+      "dll": "kernel32.dll",
+      "name": "GetTimeZoneInformation",
+      "ordinal": 0,
+      "label": "kernel32::GetTimeZoneInformation"
+    },
+    {
+      "va": 7115308,
+      "dll": "kernel32.dll",
+      "name": "IsBadCodePtr",
+      "ordinal": 0,
+      "label": "kernel32::IsBadCodePtr"
+    },
+    {
+      "va": 7115316,
+      "dll": "shell32.dll",
+      "name": "SHGetSpecialFolderPathA",
+      "ordinal": 0,
+      "label": "shell32::SHGetSpecialFolderPathA"
+    },
+    {
+      "va": 7115324,
+      "dll": "user32.dll",
+      "name": "MessageBoxW",
+      "ordinal": 0,
+      "label": "user32::MessageBoxW"
+    },
+    {
+      "va": 7115328,
+      "dll": "user32.dll",
+      "name": "CreateWindowExA",
+      "ordinal": 0,
+      "label": "user32::CreateWindowExA"
+    },
+    {
+      "va": 7115332,
+      "dll": "user32.dll",
+      "name": "ShowWindow",
+      "ordinal": 0,
+      "label": "user32::ShowWindow"
+    },
+    {
+      "va": 7115336,
+      "dll": "user32.dll",
+      "name": "UpdateWindow",
+      "ordinal": 0,
+      "label": "user32::UpdateWindow"
+    },
+    {
+      "va": 7115340,
+      "dll": "user32.dll",
+      "name": "DestroyWindow",
+      "ordinal": 0,
+      "label": "user32::DestroyWindow"
+    },
+    {
+      "va": 7115344,
+      "dll": "user32.dll",
+      "name": "wsprintfA",
+      "ordinal": 0,
+      "label": "user32::wsprintfA"
+    },
+    {
+      "va": 7115348,
+      "dll": "user32.dll",
+      "name": "SystemParametersInfoA",
+      "ordinal": 0,
+      "label": "user32::SystemParametersInfoA"
+    },
+    {
+      "va": 7115352,
+      "dll": "user32.dll",
+      "name": "GetMonitorInfoA",
+      "ordinal": 0,
+      "label": "user32::GetMonitorInfoA"
+    },
+    {
+      "va": 7115356,
+      "dll": "user32.dll",
+      "name": "SetCursor",
+      "ordinal": 0,
+      "label": "user32::SetCursor"
+    },
+    {
+      "va": 7115360,
+      "dll": "user32.dll",
+      "name": "PostQuitMessage",
+      "ordinal": 0,
+      "label": "user32::PostQuitMessage"
+    },
+    {
+      "va": 7115364,
+      "dll": "user32.dll",
+      "name": "LoadIconA",
+      "ordinal": 0,
+      "label": "user32::LoadIconA"
+    },
+    {
+      "va": 7115368,
+      "dll": "user32.dll",
+      "name": "SetFocus",
+      "ordinal": 0,
+      "label": "user32::SetFocus"
+    },
+    {
+      "va": 7115372,
+      "dll": "user32.dll",
+      "name": "ShowCursor",
+      "ordinal": 0,
+      "label": "user32::ShowCursor"
+    },
+    {
+      "va": 7115376,
+      "dll": "user32.dll",
+      "name": "UnregisterClassA",
+      "ordinal": 0,
+      "label": "user32::UnregisterClassA"
+    },
+    {
+      "va": 7115380,
+      "dll": "user32.dll",
+      "name": "DefWindowProcA",
+      "ordinal": 0,
+      "label": "user32::DefWindowProcA"
+    },
+    {
+      "va": 7115384,
+      "dll": "user32.dll",
+      "name": "GetCursor",
+      "ordinal": 0,
+      "label": "user32::GetCursor"
+    },
+    {
+      "va": 7115388,
+      "dll": "user32.dll",
+      "name": "LoadImageA",
+      "ordinal": 0,
+      "label": "user32::LoadImageA"
+    },
+    {
+      "va": 7115392,
+      "dll": "user32.dll",
+      "name": "AdjustWindowRect",
+      "ordinal": 0,
+      "label": "user32::AdjustWindowRect"
+    },
+    {
+      "va": 7115396,
+      "dll": "user32.dll",
+      "name": "FindWindowA",
+      "ordinal": 0,
+      "label": "user32::FindWindowA"
+    },
+    {
+      "va": 7115400,
+      "dll": "user32.dll",
+      "name": "LoadCursorA",
+      "ordinal": 0,
+      "label": "user32::LoadCursorA"
+    },
+    {
+      "va": 7115404,
+      "dll": "user32.dll",
+      "name": "RegisterClassA",
+      "ordinal": 0,
+      "label": "user32::RegisterClassA"
+    },
+    {
+      "va": 7115408,
+      "dll": "user32.dll",
+      "name": "wvsprintfA",
+      "ordinal": 0,
+      "label": "user32::wvsprintfA"
+    },
+    {
+      "va": 7115412,
+      "dll": "user32.dll",
+      "name": "SetActiveWindow",
+      "ordinal": 0,
+      "label": "user32::SetActiveWindow"
+    },
+    {
+      "va": 7115416,
+      "dll": "user32.dll",
+      "name": "GetForegroundWindow",
+      "ordinal": 0,
+      "label": "user32::GetForegroundWindow"
+    },
+    {
+      "va": 7115420,
+      "dll": "user32.dll",
+      "name": "GetClientRect",
+      "ordinal": 0,
+      "label": "user32::GetClientRect"
+    },
+    {
+      "va": 7115424,
+      "dll": "user32.dll",
+      "name": "GetDesktopWindow",
+      "ordinal": 0,
+      "label": "user32::GetDesktopWindow"
+    },
+    {
+      "va": 7115428,
+      "dll": "user32.dll",
+      "name": "PeekMessageA",
+      "ordinal": 0,
+      "label": "user32::PeekMessageA"
+    },
+    {
+      "va": 7115432,
+      "dll": "user32.dll",
+      "name": "TranslateMessage",
+      "ordinal": 0,
+      "label": "user32::TranslateMessage"
+    },
+    {
+      "va": 7115436,
+      "dll": "user32.dll",
+      "name": "DispatchMessageA",
+      "ordinal": 0,
+      "label": "user32::DispatchMessageA"
+    },
+    {
+      "va": 7115440,
+      "dll": "user32.dll",
+      "name": "EnableWindow",
+      "ordinal": 0,
+      "label": "user32::EnableWindow"
+    },
+    {
+      "va": 7115444,
+      "dll": "user32.dll",
+      "name": "MessageBoxA",
+      "ordinal": 0,
+      "label": "user32::MessageBoxA"
+    },
+    {
+      "va": 7115452,
+      "dll": "ws2_32.dll",
+      "name": "htons",
+      "ordinal": 9,
+      "label": "ws2_32::htons"
+    },
+    {
+      "va": 7115460,
+      "dll": "wsock32.dll",
+      "name": "accept",
+      "ordinal": 1,
+      "label": "wsock32::accept"
+    },
+    {
+      "va": 7115464,
+      "dll": "wsock32.dll",
+      "name": "listen",
+      "ordinal": 13,
+      "label": "wsock32::listen"
+    },
+    {
+      "va": 7115468,
+      "dll": "wsock32.dll",
+      "name": "ioctlsocket",
+      "ordinal": 12,
+      "label": "wsock32::ioctlsocket"
+    },
+    {
+      "va": 7115472,
+      "dll": "wsock32.dll",
+      "name": "WSAStartup",
+      "ordinal": 115,
+      "label": "wsock32::WSAStartup"
+    },
+    {
+      "va": 7115476,
+      "dll": "wsock32.dll",
+      "name": "select",
+      "ordinal": 18,
+      "label": "wsock32::select"
+    },
+    {
+      "va": 7115480,
+      "dll": "wsock32.dll",
+      "name": "setsockopt",
+      "ordinal": 21,
+      "label": "wsock32::setsockopt"
+    },
+    {
+      "va": 7115484,
+      "dll": "wsock32.dll",
+      "name": "WSACleanup",
+      "ordinal": 116,
+      "label": "wsock32::WSACleanup"
+    },
+    {
+      "va": 7115488,
+      "dll": "wsock32.dll",
+      "name": "__WSAFDIsSet",
+      "ordinal": 151,
+      "label": "wsock32::__WSAFDIsSet"
+    },
+    {
+      "va": 7115492,
+      "dll": "wsock32.dll",
+      "name": "ntohs",
+      "ordinal": 15,
+      "label": "wsock32::ntohs"
+    },
+    {
+      "va": 7115496,
+      "dll": "wsock32.dll",
+      "name": "inet_ntoa",
+      "ordinal": 11,
+      "label": "wsock32::inet_ntoa"
+    },
+    {
+      "va": 7115500,
+      "dll": "wsock32.dll",
+      "name": "gethostbyname",
+      "ordinal": 52,
+      "label": "wsock32::gethostbyname"
+    },
+    {
+      "va": 7115504,
+      "dll": "wsock32.dll",
+      "name": "gethostname",
+      "ordinal": 57,
+      "label": "wsock32::gethostname"
+    },
+    {
+      "va": 7115508,
+      "dll": "wsock32.dll",
+      "name": "send",
+      "ordinal": 19,
+      "label": "wsock32::send"
+    },
+    {
+      "va": 7115512,
+      "dll": "wsock32.dll",
+      "name": "closesocket",
+      "ordinal": 3,
+      "label": "wsock32::closesocket"
+    },
+    {
+      "va": 7115516,
+      "dll": "wsock32.dll",
+      "name": "socket",
+      "ordinal": 23,
+      "label": "wsock32::socket"
+    },
+    {
+      "va": 7115520,
+      "dll": "wsock32.dll",
+      "name": "recv",
+      "ordinal": 16,
+      "label": "wsock32::recv"
+    },
+    {
+      "va": 7115524,
+      "dll": "wsock32.dll",
+      "name": "shutdown",
+      "ordinal": 22,
+      "label": "wsock32::shutdown"
+    },
+    {
+      "va": 7115528,
+      "dll": "wsock32.dll",
+      "name": "WSAGetLastError",
+      "ordinal": 111,
+      "label": "wsock32::WSAGetLastError"
+    },
+    {
+      "va": 7115532,
+      "dll": "wsock32.dll",
+      "name": "inet_addr",
+      "ordinal": 10,
+      "label": "wsock32::inet_addr"
+    },
+    {
+      "va": 7115536,
+      "dll": "wsock32.dll",
+      "name": "connect",
+      "ordinal": 4,
+      "label": "wsock32::connect"
+    },
+    {
+      "va": 7115540,
+      "dll": "wsock32.dll",
+      "name": "sendto",
+      "ordinal": 20,
+      "label": "wsock32::sendto"
+    },
+    {
+      "va": 7115544,
+      "dll": "wsock32.dll",
+      "name": "recvfrom",
+      "ordinal": 17,
+      "label": "wsock32::recvfrom"
+    },
+    {
+      "va": 7115548,
+      "dll": "wsock32.dll",
+      "name": "bind",
+      "ordinal": 2,
+      "label": "wsock32::bind"
+    },
+    {
+      "va": 7115552,
+      "dll": "wsock32.dll",
+      "name": "getsockname",
+      "ordinal": 6,
+      "label": "wsock32::getsockname"
+    },
+    {
+      "va": 7115556,
+      "dll": "wsock32.dll",
+      "name": "htonl",
+      "ordinal": 8,
+      "label": "wsock32::htonl"
+    },
+    {
+      "va": 7115560,
+      "dll": "wsock32.dll",
+      "name": "ntohl",
+      "ordinal": 14,
+      "label": "wsock32::ntohl"
+    },
+    {
+      "va": 7115564,
+      "dll": "wsock32.dll",
+      "name": "getsockopt",
+      "ordinal": 7,
+      "label": "wsock32::getsockopt"
+    },
+    {
+      "va": 7115572,
+      "dll": "binkw32.dll",
+      "name": "_BinkOpenDirectSound@4",
+      "ordinal": 0,
+      "label": "binkw32::_BinkOpenDirectSound@4"
+    },
+    {
+      "va": 7115576,
+      "dll": "binkw32.dll",
+      "name": "_BinkSetSoundSystem@8",
+      "ordinal": 0,
+      "label": "binkw32::_BinkSetSoundSystem@8"
+    },
+    {
+      "va": 7115580,
+      "dll": "binkw32.dll",
+      "name": "_BinkSetVolume@12",
+      "ordinal": 0,
+      "label": "binkw32::_BinkSetVolume@12"
+    },
+    {
+      "va": 7115584,
+      "dll": "binkw32.dll",
+      "name": "_BinkPause@8",
+      "ordinal": 0,
+      "label": "binkw32::_BinkPause@8"
+    },
+    {
+      "va": 7115588,
+      "dll": "binkw32.dll",
+      "name": "_BinkNextFrame@4",
+      "ordinal": 0,
+      "label": "binkw32::_BinkNextFrame@4"
+    },
+    {
+      "va": 7115592,
+      "dll": "binkw32.dll",
+      "name": "_BinkWait@4",
+      "ordinal": 0,
+      "label": "binkw32::_BinkWait@4"
+    },
+    {
+      "va": 7115596,
+      "dll": "binkw32.dll",
+      "name": "_BinkDoFrame@4",
+      "ordinal": 0,
+      "label": "binkw32::_BinkDoFrame@4"
+    },
+    {
+      "va": 7115600,
+      "dll": "binkw32.dll",
+      "name": "_BinkSetSoundTrack@8",
+      "ordinal": 0,
+      "label": "binkw32::_BinkSetSoundTrack@8"
+    },
+    {
+      "va": 7115604,
+      "dll": "binkw32.dll",
+      "name": "_BinkCopyToBufferRect@44",
+      "ordinal": 0,
+      "label": "binkw32::_BinkCopyToBufferRect@44"
+    },
+    {
+      "va": 7115608,
+      "dll": "binkw32.dll",
+      "name": "_BinkClose@4",
+      "ordinal": 0,
+      "label": "binkw32::_BinkClose@4"
+    },
+    {
+      "va": 7115612,
+      "dll": "binkw32.dll",
+      "name": "_BinkOpen@8",
+      "ordinal": 0,
+      "label": "binkw32::_BinkOpen@8"
+    },
+    {
+      "va": 7115620,
+      "dll": "d3d9.dll",
+      "name": "Direct3DCreate9",
+      "ordinal": 0,
+      "label": "d3d9::Direct3DCreate9"
+    },
+    {
+      "va": 7115628,
+      "dll": "ole32.dll",
+      "name": "CoCreateInstance",
+      "ordinal": 0,
+      "label": "ole32::CoCreateInstance"
+    },
+    {
+      "va": 7115632,
+      "dll": "ole32.dll",
+      "name": "CoInitializeEx",
+      "ordinal": 0,
+      "label": "ole32::CoInitializeEx"
+    },
+    {
+      "va": 7115636,
+      "dll": "ole32.dll",
+      "name": "CoInitialize",
+      "ordinal": 0,
+      "label": "ole32::CoInitialize"
+    },
+    {
+      "va": 7115640,
+      "dll": "ole32.dll",
+      "name": "CoUninitialize",
+      "ordinal": 0,
+      "label": "ole32::CoUninitialize"
+    }
+  ],
+  "table_roots": [
+    5160960,
+    4210696,
+    4210751,
+    4212240,
+    4212448,
+    4214800,
+    4214808,
+    4227456,
+    4227488,
+    4227616,
+    4227744,
+    4227808,
+    4227865,
+    4227888,
+    4227952,
+    4228016,
+    4228054,
+    4228080,
+    4228144,
+    4228197,
+    4228224,
+    4228304,
+    4228367,
+    4228368,
+    4228448,
+    4228517,
+    4228528,
+    4228608,
+    4228667,
+    4228672,
+    4228922,
+    4229136,
+    4229311,
+    4229620,
+    4229896,
+    4230133,
+    4236528,
+    4236544,
+    4236576,
+    4236720,
+    4236752,
+    4236912,
+    4237088,
+    4237296,
+    4237568,
+    4237616,
+    4237776,
+    4237808,
+    4237840,
+    4238304,
+    4238352,
+    4238400,
+    4238576,
+    4238656,
+    4238704,
+    4238752,
+    4238944,
+    4239120,
+    4239184,
+    4239344,
+    4239504,
+    4240656,
+    4240672,
+    4240736,
+    4240816,
+    4240864,
+    4240896,
+    4240944,
+    4241024,
+    4241600,
+    4243008,
+    4243024,
+    4243072,
+    4243104,
+    4243152,
+    4243200,
+    4244304,
+    4244384,
+    4244480,
+    4245296,
+    4245472,
+    4256624,
+    4258800,
+    4258844,
+    4258880,
+    4258944,
+    4258952,
+    4258960,
+    4258968,
+    4258976,
+    4258984,
+    4258992,
+    4259011,
+    4259036,
+    4259044,
+    4259056,
+    4259076,
+    4259196,
+    4259232,
+    4259272,
+    4259356,
+    4259364,
+    4259372,
+    4259380,
+    4259388,
+    4259396,
+    4259404,
+    4259423,
+    4259448,
+    4259456,
+    4259472,
+    4259492,
+    4259872,
+    4259904,
+    4259907,
+    4259909,
+    4259917,
+    4259922,
+    4259923,
+    4259924,
+    4259927,
+    4261704,
+    4261717,
+    4261920,
+    4261964,
+    4262000,
+    4262064,
+    4262072,
+    4262080,
+    4262088,
+    4262096,
+    4262104,
+    4262112,
+    4262131,
+    4262156,
+    4262164,
+    4262176,
+    4262196,
+    4262316,
+    4262352,
+    4262392,
+    4262476,
+    4262484,
+    4262492,
+    4262500,
+    4262508,
+    4262516,
+    4262524,
+    4262543,
+    4262568,
+    4262576,
+    4262592,
+    4262612,
+    4263180,
+    4263834,
+    4263863,
+    4263939,
+    4264004,
+    4264013,
+    4264075,
+    4264234,
+    4264300,
+    4264617,
+    4264819,
+    4265736,
+    4266432,
+    4266476,
+    4266512,
+    4266576,
+    4266584,
+    4266592,
+    4266600,
+    4266608,
+    4266616,
+    4266624,
+    4266643,
+    4266668,
+    4266676,
+    4266688,
+    4266708,
+    4266828,
+    4266864,
+    4266904,
+    4266988,
+    4266996,
+    4267004,
+    4267012,
+    4267020,
+    4267028,
+    4267036,
+    4267055,
+    4267080,
+    4267088,
+    4267104,
+    4267124,
+    4270208,
+    4270221,
+    4270416,
+    4270460,
+    4270496,
+    4270560,
+    4270568,
+    4270576,
+    4270584,
+    4270592,
+    4270600,
+    4270608,
+    4270627,
+    4270652,
+    4270660,
+    4270672,
+    4270692,
+    4270812,
+    4270848,
+    4270888,
+    4270972,
+    4270980,
+    4270988,
+    4270996,
+    4271004,
+    4271012,
+    4271020,
+    4271039,
+    4271064,
+    4271072,
+    4271088,
+    4271108,
+    4271646,
+    4272846,
+    4272903,
+    4273232,
+    4274219,
+    4274474,
+    4274643,
+    4276517,
+    4276544,
+    4279054,
+    4279828,
+    4281321,
+    4281325,
+    4282852,
+    4283543,
+    4290908,
+    4290924,
+    4292336,
+    4292850,
+    4294144,
+    4294176,
+    4294192,
+    4294244,
+    4294280,
+    4294316,
+    4294332,
+    4294352,
+    4294392,
+    4294408,
+    4294428,
+    4294484,
+    4294776,
+    4294804,
+    4294832,
+    4295168,
+    4295960,
+    4297677,
+    4299054,
+    4305504,
+    4305872,
+    4307856,
+    4307880,
+    4307912,
+    4308228,
+    4309888,
+    4312032,
+    4312048,
+    4312080,
+    4312224,
+    4325442,
+    4333236,
+    4333260,
+    4333296,
+    4333312,
+    4333332,
+    4333372,
+    4333388,
+    4333408,
+    4333448,
+    4333464,
+    4333520,
+    4333536,
+    4333564,
+    4333580,
+    4333924,
+    4333952,
+    4333980,
+    4335884,
+    4342032,
+    4342056,
+    4342088,
+    4342337,
+    4342338,
+    4346912,
+    4346944,
+    4346996,
+    4357504,
+    4390945,
+    4390985,
+    4408131,
+    4456515,
+    4456517,
+    4456521,
+    4456526,
+    4456530,
+    4473888,
+    4473923,
+    4473957,
+    4522050,
+    4522051,
+    4522052,
+    4522053,
+    4522055,
+    4522060,
+    4522064,
+    4522066,
+    4522068,
+    4522070,
+    4522071,
+    4539716,
+    4539717,
+    4539718,
+    4539734,
+    4543061,
+    4587521,
+    4587599,
+    4587623,
+    4587628,
+    4605441,
+    4605465,
+    4605510,
+    4605543,
+    4605548,
+    4653091,
+    4653125,
+    4653126,
+    4653134,
+    4653139,
+    4653393,
+    4671243,
+    4671302,
+    4718624,
+    4718659,
+    4718663,
+    4718676,
+    4735809,
+    4737037,
+    4784160,
+    4784193,
+    4784199,
+    4784201,
+    4784204,
+    4784210,
+    4784211,
+    4784212,
+    4784213,
+    4784215,
+    4784229,
+    4802829,
+    4802888,
+    4802899,
+    4802917,
+    4820224,
+    4849696,
+    4849722,
+    4868693,
+    4915211,
+    4915232,
+    4915275,
+    4934413,
+    4934467,
+    4934474,
+    4934486,
+    4980737,
+    4980787,
+    4980805,
+    4980809,
+    4980812,
+    4980819,
+    4997458,
+    4997460,
+    5000193,
+    5000205,
+    5000268,
+    5000279,
+    5046304,
+    5065997,
+    5066033,
+    5066061,
+    5066063,
+    5111873,
+    5111881,
+    5111885,
+    5111887,
+    5111895,
+    5131849,
+    5131853,
+    5131861,
+    5134159,
+    5177345,
+    5177376,
+    5177412,
+    5177414,
+    5177416,
+    5177417,
+    5177423,
+    5177427,
+    5177428,
+    5197569,
+    5197638,
+    5197641,
+    5197644,
+    5197646,
+    5242924,
+    5242945,
+    5242948,
+    5242957,
+    5242958,
+    5242960,
+    5263439,
+    5308497,
+    5329228,
+    5373960,
+    5374017,
+    5374021,
+    5374032,
+    5374033,
+    5374034,
+    5374036,
+    5394970,
+    5394993,
+    5395061,
+    5439557,
+    5439560,
+    5439561,
+    5439564,
+    5439567,
+    5439570,
+    5439580,
+    5439583,
+    5460736,
+    5460768,
+    5460813,
+    5460818,
+    5460822,
+    5505056,
+    5505093,
+    5505102,
+    5505107,
+    5505108,
+    5505109,
+    5526602,
+    5570625,
+    5570643,
+    5570644,
+    5570675,
+    5592341,
+    5592345,
+    5592352,
+    5592364,
+    5592405,
+    5592427,
+    5636096,
+    5636151,
+    5636197,
+    5658112,
+    5658213,
+    5701661,
+    5701664,
+    5701702,
+    5701716,
+    5701718,
+    5701719,
+    5723988,
+    5767256,
+    5784916,
+    5789706,
+    5789782,
+    5832773,
+    5832786,
+    5832788,
+    5854281,
+    5855501,
+    5855596,
+    5898270,
+    5898330,
+    5898333,
+    5921293,
+    5921369,
+    5963867,
+    5987163,
+    6029342,
+    6029404,
+    6052874,
+    6052955,
+    6094940,
+    6094941,
+    6118716,
+    6122350,
+    6125413,
+    6160383,
+    6184541,
+    6225988,
+    6225998,
+    6225999,
+    6226003,
+    6250318,
+    6250323,
+    6250334,
+    6250349,
+    6255397,
+    6291487,
+    6291545,
+    6291552,
+    6316088,
+    6357024,
+    6357091,
+    6357093,
+    6357096,
+    6357102,
+    6357107,
+    6357108,
+    6381836,
+    6381868,
+    6381891,
+    6381925,
+    6381928,
+    6381934,
+    6422636,
+    6422966,
+    6488096,
+    6488110,
+    6488155,
+    6488161,
+    6488165,
+    6513440,
+    6513506,
+    6513507,
+    6513509,
+    6513518,
+    6513519,
+    6513522,
+    6553696,
+    6553697,
+    6553711,
+    6553714,
+    6553818,
+    6563148,
+    6563193,
+    6578541,
+    6579297,
+    6579299,
+    6581861,
+    6619218,
+    6619219,
+    6619234,
+    6619235,
+    6619236,
+    6619237,
+    6619240,
+    6619250,
+    6619251,
+    6619254,
+    6644577,
+    6644590,
+    6645096,
+    6645107,
+    6646884,
+    6648677,
+    6684672,
+    6684723,
+    6684773,
+    6684774,
+    6684780,
+    6684782,
+    6684825,
+    6684876,
+    6684927,
+    6710805,
+    6710864,
+    6710885,
+    6710887,
+    6710894,
+    6750309,
+    6750311,
+    6750318,
+    6776597,
+    6776656,
+    6776677,
+    6776684,
+    6776687,
+    6778479,
+    6815843,
+    6815848,
+    6816618,
+    6842406,
+    6842467,
+    6881362,
+    6881381,
+    6881383,
+    6881385,
+    6881394,
+    6881397,
+    6908003,
+    6908228,
+    6908241,
+    6908260,
+    6908263,
+    6908267,
+    6908274,
+    6911278,
+    6946816,
+    6946921,
+    6946922,
+    6947434,
+    6947690,
+    6974041,
+    6974057,
+    6974060,
+    6974063,
+    7012458,
+    7039851,
+    7039854,
+    7077968,
+    7077985,
+    7077987,
+    7077989,
+    7077995,
+    7077996,
+    7078005,
+    7105558,
+    7105633,
+    7105636,
+    7105637,
+    7105641,
+    7105644,
+    7105646,
+    7107949
+  ],
+  "missing_imm_targets": [
+    {
+      "target": "0x467400",
+      "inside_function": null,
+      "refs": 1,
+      "first_ref": "0x4c3fd2",
+      "ref_function": "0x4c3d00",
+      "kind": "push imm",
+      "first_bytes": "568bc18b0d74"
+    },
+    {
+      "target": "0x49afd0",
+      "inside_function": null,
+      "refs": 1,
+      "first_ref": "0x49b100",
+      "ref_function": "0x49afa0",
+      "kind": "push imm",
+      "first_bytes": "d94120d85a20"
+    },
+    {
+      "target": "0x4bc984",
+      "inside_function": null,
+      "refs": 1,
+      "first_ref": "0x4bc7a5",
+      "ref_function": "0x4bc6f0",
+      "kind": "mov reg,imm",
+      "first_bytes": "aac74b0000c8"
+    },
+    {
+      "target": "0x4d3fe0",
+      "inside_function": null,
+      "refs": 1,
+      "first_ref": "0x4d45f0",
+      "ref_function": "0x4d44fc",
+      "kind": "mov [..],imm",
+      "first_bytes": "6a01c7059891"
+    }
+  ],
+  "fnptr_tables": [
+    {
+      "va": 7123800,
+      "count": 3
+    },
+    {
+      "va": 7139480,
+      "count": 4
+    },
+    {
+      "va": 7139600,
+      "count": 164
+    },
+    {
+      "va": 7149860,
+      "count": 4
+    },
+    {
+      "va": 7154480,
+      "count": 27
+    },
+    {
+      "va": 7154620,
+      "count": 36
+    },
+    {
+      "va": 7170416,
+      "count": 63
+    },
+    {
+      "va": 7200064,
+      "count": 119
+    },
+    {
+      "va": 7200552,
+      "count": 79
+    },
+    {
+      "va": 7208848,
+      "count": 54
+    },
+    {
+      "va": 7209420,
+      "count": 7
+    },
+    {
+      "va": 7209484,
+      "count": 14
+    },
+    {
+      "va": 7210376,
+      "count": 41
+    },
+    {
+      "va": 7214560,
+      "count": 42
+    },
+    {
+      "va": 7218712,
+      "count": 41
+    },
+    {
+      "va": 7219088,
+      "count": 41
+    },
+    {
+      "va": 7219432,
+      "count": 41
+    },
+    {
+      "va": 7231736,
+      "count": 41
+    },
+    {
+      "va": 7259556,
+      "count": 3
+    },
+    {
+      "va": 7264492,
+      "count": 4
+    },
+    {
+      "va": 7264532,
+      "count": 36
+    },
+    {
+      "va": 7264772,
+      "count": 4
+    },
+    {
+      "va": 7264796,
+      "count": 18
+    },
+    {
+      "va": 7265644,
+      "count": 6
+    },
+    {
+      "va": 7265680,
+      "count": 8
+    },
+    {
+      "va": 7265820,
+      "count": 4
+    },
+    {
+      "va": 7266208,
+      "count": 12
+    },
+    {
+      "va": 7266272,
+      "count": 3
+    },
+    {
+      "va": 7266332,
+      "count": 6
+    },
+    {
+      "va": 7266456,
+      "count": 11
+    },
+    {
+      "va": 7266748,
+      "count": 4
+    },
+    {
+      "va": 7267040,
+      "count": 17
+    },
+    {
+      "va": 7267112,
+      "count": 17
+    },
+    {
+      "va": 7267332,
+      "count": 7
+    },
+    {
+      "va": 7268148,
+      "count": 3
+    },
+    {
+      "va": 7268536,
+      "count": 16
+    },
+    {
+      "va": 7268980,
+      "count": 9
+    },
+    {
+      "va": 7270808,
+      "count": 12
+    },
+    {
+      "va": 7271012,
+      "count": 124
+    },
+    {
+      "va": 7273348,
+      "count": 4
+    },
+    {
+      "va": 7275488,
+      "count": 58
+    },
+    {
+      "va": 7276916,
+      "count": 27
+    },
+    {
+      "va": 7277732,
+      "count": 5
+    },
+    {
+      "va": 7278060,
+      "count": 11
+    },
+    {
+      "va": 7278324,
+      "count": 3
+    },
+    {
+      "va": 7278340,
+      "count": 6
+    },
+    {
+      "va": 7278416,
+      "count": 4
+    },
+    {
+      "va": 7278468,
+      "count": 6
+    },
+    {
+      "va": 7278524,
+      "count": 5
+    },
+    {
+      "va": 7278604,
+      "count": 3
+    },
+    {
+      "va": 7278656,
+      "count": 8
+    },
+    {
+      "va": 7278720,
+      "count": 5
+    },
+    {
+      "va": 7278772,
+      "count": 7
+    },
+    {
+      "va": 7278836,
+      "count": 3
+    },
+    {
+      "va": 7278864,
+      "count": 3
+    },
+    {
+      "va": 7278928,
+      "count": 4
+    },
+    {
+      "va": 7278980,
+      "count": 5
+    },
+    {
+      "va": 7279016,
+      "count": 3
+    },
+    {
+      "va": 7279444,
+      "count": 24
+    },
+    {
+      "va": 7279572,
+      "count": 5
+    },
+    {
+      "va": 7279624,
+      "count": 6
+    },
+    {
+      "va": 7279652,
+      "count": 20
+    },
+    {
+      "va": 7279820,
+      "count": 5
+    },
+    {
+      "va": 7279848,
+      "count": 7
+    },
+    {
+      "va": 7279892,
+      "count": 3
+    },
+    {
+      "va": 7280000,
+      "count": 65
+    },
+    {
+      "va": 7281516,
+      "count": 25
+    },
+    {
+      "va": 7282140,
+      "count": 68
+    },
+    {
+      "va": 7284212,
+      "count": 45
+    },
+    {
+      "va": 7285624,
+      "count": 3
+    },
+    {
+      "va": 7285648,
+      "count": 12
+    },
+    {
+      "va": 7286336,
+      "count": 28
+    },
+    {
+      "va": 7287976,
+      "count": 4
+    },
+    {
+      "va": 7288508,
+      "count": 3
+    },
+    {
+      "va": 7290556,
+      "count": 4
+    },
+    {
+      "va": 7290632,
+      "count": 4
+    },
+    {
+      "va": 7290840,
+      "count": 8
+    },
+    {
+      "va": 7291172,
+      "count": 4
+    },
+    {
+      "va": 7291220,
+      "count": 12
+    },
+    {
+      "va": 7291416,
+      "count": 8
+    },
+    {
+      "va": 7291796,
+      "count": 4
+    },
+    {
+      "va": 7291944,
+      "count": 5
+    },
+    {
+      "va": 7292208,
+      "count": 4
+    },
+    {
+      "va": 7292264,
+      "count": 16
+    },
+    {
+      "va": 7292544,
+      "count": 12
+    },
+    {
+      "va": 7293076,
+      "count": 5
+    },
+    {
+      "va": 7293332,
+      "count": 4
+    },
+    {
+      "va": 7293432,
+      "count": 8
+    },
+    {
+      "va": 7293816,
+      "count": 12
+    },
+    {
+      "va": 7294156,
+      "count": 9
+    },
+    {
+      "va": 7294216,
+      "count": 9
+    },
+    {
+      "va": 7294348,
+      "count": 8
+    },
+    {
+      "va": 7294452,
+      "count": 8
+    },
+    {
+      "va": 7294664,
+      "count": 17
+    },
+    {
+      "va": 7295164,
+      "count": 4
+    },
+    {
+      "va": 7295704,
+      "count": 12
+    },
+    {
+      "va": 7296740,
+      "count": 23
+    },
+    {
+      "va": 7297592,
+      "count": 16
+    },
+    {
+      "va": 7298228,
+      "count": 28
+    },
+    {
+      "va": 7298356,
+      "count": 10
+    },
+    {
+      "va": 7298424,
+      "count": 13
+    },
+    {
+      "va": 7298524,
+      "count": 5
+    },
+    {
+      "va": 7298624,
+      "count": 38
+    },
+    {
+      "va": 7298780,
+      "count": 10
+    },
+    {
+      "va": 7298836,
+      "count": 20
+    },
+    {
+      "va": 7298936,
+      "count": 19
+    },
+    {
+      "va": 7299032,
+      "count": 20
+    },
+    {
+      "va": 7299136,
+      "count": 40
+    },
+    {
+      "va": 7300012,
+      "count": 155
+    },
+    {
+      "va": 7300644,
+      "count": 12
+    },
+    {
+      "va": 7300848,
+      "count": 6
+    },
+    {
+      "va": 7300900,
+      "count": 4
+    },
+    {
+      "va": 7300920,
+      "count": 24
+    },
+    {
+      "va": 7301096,
+      "count": 30
+    },
+    {
+      "va": 7301232,
+      "count": 25
+    },
+    {
+      "va": 7304084,
+      "count": 36
+    },
+    {
+      "va": 7304248,
+      "count": 17
+    },
+    {
+      "va": 7304324,
+      "count": 14
+    },
+    {
+      "va": 7304412,
+      "count": 6
+    },
+    {
+      "va": 7304564,
+      "count": 5
+    },
+    {
+      "va": 7304592,
+      "count": 9
+    },
+    {
+      "va": 7304648,
+      "count": 26
+    },
+    {
+      "va": 7304768,
+      "count": 122
+    },
+    {
+      "va": 7307304,
+      "count": 9
+    },
+    {
+      "va": 7307372,
+      "count": 27
+    },
+    {
+      "va": 7307488,
+      "count": 63
+    },
+    {
+      "va": 7307756,
+      "count": 27
+    },
+    {
+      "va": 7307872,
+      "count": 54
+    },
+    {
+      "va": 7308096,
+      "count": 19
+    },
+    {
+      "va": 7308180,
+      "count": 9
+    },
+    {
+      "va": 7308224,
+      "count": 9
+    },
+    {
+      "va": 7308268,
+      "count": 28
+    },
+    {
+      "va": 7308388,
+      "count": 18
+    },
+    {
+      "va": 7308468,
+      "count": 45
+    },
+    {
+      "va": 7308656,
+      "count": 27
+    },
+    {
+      "va": 7308772,
+      "count": 36
+    },
+    {
+      "va": 7308924,
+      "count": 9
+    },
+    {
+      "va": 7308968,
+      "count": 9
+    },
+    {
+      "va": 7309040,
+      "count": 27
+    },
+    {
+      "va": 7309172,
+      "count": 27
+    },
+    {
+      "va": 7309288,
+      "count": 55
+    },
+    {
+      "va": 7309516,
+      "count": 13
+    },
+    {
+      "va": 7309576,
+      "count": 3
+    },
+    {
+      "va": 7310404,
+      "count": 8
+    },
+    {
+      "va": 7310628,
+      "count": 17
+    },
+    {
+      "va": 7310816,
+      "count": 12
+    },
+    {
+      "va": 7311004,
+      "count": 6
+    },
+    {
+      "va": 7311044,
+      "count": 17
+    },
+    {
+      "va": 7311128,
+      "count": 16
+    },
+    {
+      "va": 7311208,
+      "count": 46
+    },
+    {
+      "va": 7311404,
+      "count": 14
+    },
+    {
+      "va": 7311476,
+      "count": 10
+    },
+    {
+      "va": 7311532,
+      "count": 39
+    },
+    {
+      "va": 7311696,
+      "count": 17
+    },
+    {
+      "va": 7311772,
+      "count": 62
+    },
+    {
+      "va": 7312028,
+      "count": 7
+    },
+    {
+      "va": 7312072,
+      "count": 37
+    },
+    {
+      "va": 7312224,
+      "count": 45
+    },
+    {
+      "va": 7312848,
+      "count": 37
+    },
+    {
+      "va": 7313096,
+      "count": 64
+    },
+    {
+      "va": 7313376,
+      "count": 29
+    },
+    {
+      "va": 7313684,
+      "count": 11
+    },
+    {
+      "va": 7313744,
+      "count": 30
+    },
+    {
+      "va": 7314964,
+      "count": 3
+    },
+    {
+      "va": 7315008,
+      "count": 3
+    },
+    {
+      "va": 7320272,
+      "count": 5
+    },
+    {
+      "va": 7320296,
+      "count": 22
+    },
+    {
+      "va": 7320580,
+      "count": 23
+    },
+    {
+      "va": 7320696,
+      "count": 20
+    },
+    {
+      "va": 7320912,
+      "count": 16
+    },
+    {
+      "va": 7325232,
+      "count": 19
+    },
+    {
+      "va": 7325376,
+      "count": 29
+    },
+    {
+      "va": 7325632,
+      "count": 3
+    },
+    {
+      "va": 7325656,
+      "count": 5
+    },
+    {
+      "va": 7325680,
+      "count": 8
+    },
+    {
+      "va": 7325900,
+      "count": 11
+    },
+    {
+      "va": 7325992,
+      "count": 7
+    },
+    {
+      "va": 7326060,
+      "count": 6
+    },
+    {
+      "va": 7326488,
+      "count": 7
+    },
+    {
+      "va": 7327012,
+      "count": 9
+    },
+    {
+      "va": 7327332,
+      "count": 4
+    },
+    {
+      "va": 7328980,
+      "count": 3
+    },
+    {
+      "va": 7329024,
+      "count": 23
+    },
+    {
+      "va": 7329128,
+      "count": 8
+    },
+    {
+      "va": 7329172,
+      "count": 7
+    },
+    {
+      "va": 7329628,
+      "count": 6
+    },
+    {
+      "va": 7329808,
+      "count": 28
+    },
+    {
+      "va": 7329936,
+      "count": 47
+    },
+    {
+      "va": 7330240,
+      "count": 16
+    },
+    {
+      "va": 7330320,
+      "count": 63
+    },
+    {
+      "va": 7330576,
+      "count": 67
+    },
+    {
+      "va": 7330848,
+      "count": 49
+    },
+    {
+      "va": 7331048,
+      "count": 74
+    },
+    {
+      "va": 7331360,
+      "count": 26
+    },
+    {
+      "va": 7331544,
+      "count": 53
+    },
+    {
+      "va": 7331768,
+      "count": 35
+    },
+    {
+      "va": 7331912,
+      "count": 35
+    },
+    {
+      "va": 7332056,
+      "count": 31
+    },
+    {
+      "va": 7332200,
+      "count": 33
+    },
+    {
+      "va": 7332352,
+      "count": 33
+    },
+    {
+      "va": 7332488,
+      "count": 33
+    },
+    {
+      "va": 7332624,
+      "count": 16
+    },
+    {
+      "va": 7333416,
+      "count": 3
+    },
+    {
+      "va": 7344132,
+      "count": 1025
+    },
+    {
+      "va": 7348240,
+      "count": 6
+    },
+    {
+      "va": 7353696,
+      "count": 3
+    },
+    {
+      "va": 7355640,
+      "count": 6
+    },
+    {
+      "va": 7356480,
+      "count": 148
+    },
+    {
+      "va": 7362216,
+      "count": 3
+    },
+    {
+      "va": 7362936,
+      "count": 3
+    },
+    {
+      "va": 7363620,
+      "count": 3
+    },
+    {
+      "va": 7364300,
+      "count": 6
+    },
+    {
+      "va": 7364328,
+      "count": 38
+    },
+    {
+      "va": 7364484,
+      "count": 7
+    },
+    {
+      "va": 7364548,
+      "count": 4
+    },
+    {
+      "va": 7364580,
+      "count": 5
+    },
+    {
+      "va": 7368676,
+      "count": 4
+    },
+    {
+      "va": 7369352,
+      "count": 3
+    },
+    {
+      "va": 7375708,
+      "count": 3
+    },
+    {
+      "va": 7405984,
+      "count": 16
+    },
+    {
+      "va": 7445568,
+      "count": 16
+    },
+    {
+      "va": 7453352,
+      "count": 4
+    },
+    {
+      "va": 7453448,
+      "count": 4
+    },
+    {
+      "va": 7453544,
+      "count": 4
+    },
+    {
+      "va": 7453640,
+      "count": 4
+    },
+    {
+      "va": 7453736,
+      "count": 4
+    },
+    {
+      "va": 7453824,
+      "count": 4
+    },
+    {
+      "va": 7453888,
+      "count": 4
+    },
+    {
+      "va": 7453976,
+      "count": 4
+    },
+    {
+      "va": 7454200,
+      "count": 8
+    },
+    {
+      "va": 7454732,
+      "count": 8
+    },
+    {
+      "va": 7454964,
+      "count": 8
+    },
+    {
+      "va": 7460640,
+      "count": 7
+    },
+    {
+      "va": 15867688,
+      "count": 7
+    },
+    {
+      "va": 15867736,
+      "count": 6
+    },
+    {
+      "va": 15867792,
+      "count": 3
+    },
+    {
+      "va": 15868092,
+      "count": 4
+    },
+    {
+      "va": 15868248,
+      "count": 3
+    },
+    {
+      "va": 15868368,
+      "count": 3
+    },
+    {
+      "va": 15889056,
+      "count": 8
+    },
+    {
+      "va": 15889160,
+      "count": 4
+    },
+    {
+      "va": 15889252,
+      "count": 3
+    },
+    {
+      "va": 15889348,
+      "count": 3
+    },
+    {
+      "va": 15889408,
+      "count": 3
+    },
+    {
+      "va": 15889428,
+      "count": 3
+    },
+    {
+      "va": 15889476,
+      "count": 3
+    },
+    {
+      "va": 15889604,
+      "count": 6
+    },
+    {
+      "va": 15889644,
+      "count": 4
+    },
+    {
+      "va": 16056304,
+      "count": 5
+    },
+    {
+      "va": 16056504,
+      "count": 5
+    },
+    {
+      "va": 16056704,
+      "count": 5
+    },
+    {
+      "va": 16087884,
+      "count": 3
+    },
+    {
+      "va": 16099252,
+      "count": 3
+    },
+    {
+      "va": 16104232,
+      "count": 3
+    },
+    {
+      "va": 16114352,
+      "count": 3
+    },
+    {
+      "va": 16114472,
+      "count": 9
+    },
+    {
+      "va": 16114584,
+      "count": 4
+    },
+    {
+      "va": 16114748,
+      "count": 3
+    },
+    {
+      "va": 16114884,
+      "count": 9
+    },
+    {
+      "va": 16114996,
+      "count": 4
+    },
+    {
+      "va": 16118336,
+      "count": 3
+    },
+    {
+      "va": 16118456,
+      "count": 9
+    },
+    {
+      "va": 16118568,
+      "count": 4
+    },
+    {
+      "va": 16118732,
+      "count": 3
+    },
+    {
+      "va": 16118868,
+      "count": 9
+    },
+    {
+      "va": 16118980,
+      "count": 4
+    },
+    {
+      "va": 16164988,
+      "count": 25
+    },
+    {
+      "va": 16165092,
+      "count": 25
+    },
+    {
+      "va": 16165196,
+      "count": 25
+    },
+    {
+      "va": 16165300,
+      "count": 25
+    },
+    {
+      "va": 16165428,
+      "count": 25
+    },
+    {
+      "va": 16165532,
+      "count": 25
+    },
+    {
+      "va": 16177460,
+      "count": 10
+    },
+    {
+      "va": 16177536,
+      "count": 4
+    },
+    {
+      "va": 16177616,
+      "count": 3
+    },
+    {
+      "va": 16181160,
+      "count": 3
+    },
+    {
+      "va": 16181256,
+      "count": 3
+    },
+    {
+      "va": 16181288,
+      "count": 3
+    },
+    {
+      "va": 16181332,
+      "count": 3
+    },
+    {
+      "va": 16181364,
+      "count": 3
+    },
+    {
+      "va": 16181408,
+      "count": 3
+    },
+    {
+      "va": 16181480,
+      "count": 3
+    },
+    {
+      "va": 16181524,
+      "count": 3
+    },
+    {
+      "va": 16181944,
+      "count": 3
+    },
+    {
+      "va": 16183848,
+      "count": 3
+    },
+    {
+      "va": 16189696,
+      "count": 4
+    },
+    {
+      "va": 16189720,
+      "count": 4
+    },
+    {
+      "va": 16194984,
+      "count": 4
+    },
+    {
+      "va": 16196012,
+      "count": 6
+    },
+    {
+      "va": 16197984,
+      "count": 8
+    },
+    {
+      "va": 16198088,
+      "count": 4
+    },
+    {
+      "va": 16198180,
+      "count": 3
+    },
+    {
+      "va": 16198288,
+      "count": 3
+    },
+    {
+      "va": 16198348,
+      "count": 3
+    },
+    {
+      "va": 16198380,
+      "count": 3
+    },
+    {
+      "va": 16198428,
+      "count": 3
+    },
+    {
+      "va": 16198552,
+      "count": 6
+    },
+    {
+      "va": 16219896,
+      "count": 8
+    },
+    {
+      "va": 16220000,
+      "count": 4
+    },
+    {
+      "va": 16220100,
+      "count": 3
+    },
+    {
+      "va": 16220200,
+      "count": 3
+    },
+    {
+      "va": 16220268,
+      "count": 3
+    },
+    {
+      "va": 16220292,
+      "count": 3
+    },
+    {
+      "va": 16220340,
+      "count": 3
+    },
+    {
+      "va": 16220464,
+      "count": 6
+    },
+    {
+      "va": 16243068,
+      "count": 3
+    },
+    {
+      "va": 16246568,
+      "count": 3
+    },
+    {
+      "va": 16297104,
+      "count": 4
+    },
+    {
+      "va": 16298292,
+      "count": 3
+    },
+    {
+      "va": 16312852,
+      "count": 4
+    },
+    {
+      "va": 16312872,
+      "count": 3
+    },
+    {
+      "va": 16315128,
+      "count": 8
+    },
+    {
+      "va": 16315232,
+      "count": 4
+    },
+    {
+      "va": 16315452,
+      "count": 3
+    },
+    {
+      "va": 16315564,
+      "count": 3
+    },
+    {
+      "va": 16315616,
+      "count": 3
+    },
+    {
+      "va": 16315740,
+      "count": 6
+    },
+    {
+      "va": 16315856,
+      "count": 6
+    },
+    {
+      "va": 16332584,
+      "count": 6
+    },
+    {
+      "va": 16334524,
+      "count": 3
+    },
+    {
+      "va": 16381264,
+      "count": 13
+    },
+    {
+      "va": 16409632,
+      "count": 3
+    },
+    {
+      "va": 16409752,
+      "count": 9
+    },
+    {
+      "va": 16409864,
+      "count": 4
+    },
+    {
+      "va": 16410028,
+      "count": 3
+    },
+    {
+      "va": 16410164,
+      "count": 9
+    },
+    {
+      "va": 16410276,
+      "count": 4
+    },
+    {
+      "va": 16412752,
+      "count": 3
+    },
+    {
+      "va": 16412872,
+      "count": 9
+    },
+    {
+      "va": 16412984,
+      "count": 4
+    },
+    {
+      "va": 16413148,
+      "count": 3
+    },
+    {
+      "va": 16413284,
+      "count": 9
+    },
+    {
+      "va": 16413396,
+      "count": 4
+    },
+    {
+      "va": 16416548,
+      "count": 8
+    },
+    {
+      "va": 16441584,
+      "count": 3
+    },
+    {
+      "va": 16444832,
+      "count": 11
+    },
+    {
+      "va": 16445048,
+      "count": 3
+    },
+    {
+      "va": 16445116,
+      "count": 3
+    },
+    {
+      "va": 16445188,
+      "count": 3
+    },
+    {
+      "va": 16445220,
+      "count": 3
+    },
+    {
+      "va": 16445264,
+      "count": 3
+    },
+    {
+      "va": 16445296,
+      "count": 3
+    },
+    {
+      "va": 16445708,
+      "count": 3
+    },
+    {
+      "va": 16446044,
+      "count": 3
+    },
+    {
+      "va": 16451660,
+      "count": 4
+    },
+    {
+      "va": 16459100,
+      "count": 3
+    },
+    {
+      "va": 16460068,
+      "count": 10
+    },
+    {
+      "va": 16464032,
+      "count": 8
+    },
+    {
+      "va": 16464136,
+      "count": 4
+    },
+    {
+      "va": 16464352,
+      "count": 3
+    },
+    {
+      "va": 16464460,
+      "count": 3
+    },
+    {
+      "va": 16464508,
+      "count": 3
+    },
+    {
+      "va": 16464632,
+      "count": 6
+    },
+    {
+      "va": 16789852,
+      "count": 3
+    },
+    {
+      "va": 16789872,
+      "count": 5
+    },
+    {
+      "va": 16789908,
+      "count": 3
+    },
+    {
+      "va": 16789956,
+      "count": 8
+    },
+    {
+      "va": 16790004,
+      "count": 3
+    },
+    {
+      "va": 16790032,
+      "count": 5
+    },
+    {
+      "va": 16798964,
+      "count": 9
+    },
+    {
+      "va": 16799004,
+      "count": 4
+    },
+    {
+      "va": 16799056,
+      "count": 7
+    },
+    {
+      "va": 16799112,
+      "count": 7
+    },
+    {
+      "va": 16799148,
+      "count": 4
+    },
+    {
+      "va": 16799168,
+      "count": 5
+    },
+    {
+      "va": 16799196,
+      "count": 8
+    },
+    {
+      "va": 16799252,
+      "count": 4
+    },
+    {
+      "va": 16803076,
+      "count": 5
+    },
+    {
+      "va": 16888392,
+      "count": 3
+    },
+    {
+      "va": 16907840,
+      "count": 8
+    },
+    {
+      "va": 16907944,
+      "count": 4
+    },
+    {
+      "va": 16908148,
+      "count": 3
+    },
+    {
+      "va": 16908244,
+      "count": 3
+    },
+    {
+      "va": 16908292,
+      "count": 3
+    },
+    {
+      "va": 16908420,
+      "count": 6
+    },
+    {
+      "va": 16952908,
+      "count": 4
+    },
+    {
+      "va": 16952940,
+      "count": 4
+    },
+    {
+      "va": 16952960,
+      "count": 7
+    },
+    {
+      "va": 16952996,
+      "count": 4
+    }
+  ],
+  "notes": [
+    "New NoCD EXE only. Do not mix with 30MB original_patched.",
+    "IAT labels are definitive for this binary.",
+    "table_roots: 644 targets from function-pointer tables not in a pure OEP closure.",
+    "missing_imm: immediate pointers that look like function starts.",
+    "SecuROM region should stay as data/native; only two call sites into it from game code.",
+    "Securom call/jmp sites: E8/E9 from first .text into executable SecuROM sections only (filtered).",
+    "Found 607 sites / 607 unique targets (may include data false positives; verify in Ghidra).",
+    "Documented functions 0x579CD0 / 0x5A24A0 exist in this binary; direct E8 to 0x1032EC6 not present (notes may refer to different build)."
+  ],
+  "crc32": "0x5cbc6ed8",
+  "known_functions": [
+    {
+      "va": 6074198,
+      "name": "entry",
+      "note": "MSVC CRT startup (push 60h)"
+    },
+    {
+      "va": 6095248,
+      "name": "chkstk_thunk",
+      "note": "jmp to __chkstk body"
+    },
+    {
+      "va": 4309895,
+      "name": "chkstk_cmp",
+      "note": "cmp eax,1000h; jmp continue"
+    },
+    {
+      "va": 6095253,
+      "name": "chkstk_body",
+      "note": "__chkstk continuation"
+    },
+    {
+      "va": 5741776,
+      "name": "sub_579CD0",
+      "note": "documented SecuROM-related game fn (verify xrefs)"
+    },
+    {
+      "va": 5907616,
+      "name": "sub_5A24A0",
+      "note": "documented SecuROM-related game fn (verify xrefs)"
+    }
+  ],
+  "securom_call_sites_note": "Linear E8/E9 scan into SecuROM exec sections; many are likely data false positives. Prefer Ghidra xrefs after import."
+}

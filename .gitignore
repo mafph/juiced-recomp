@@ -1,0 +1,66 @@
+# ---- Build output (CMake / Ninja / MSVC / WSL cross) ----
+build/
+build_wsl/
+obj/
+CMakeFiles/
+cmake-build-*/
+CMakeCache.txt
+build.ninja
+*.ninja
+.ninja_deps
+.ninja_log
+cmake_install.cmake
+*.obj
+*.o
+*.a
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.idb
+*.exe
+*.dll
+*.so
+
+# ---- Generated recompiler output (huge, regenerable by translator.py) ----
+src/recomp/gen/
+src/recomp/gen2/
+src/game/recomp/gen/
+
+# ---- Large captured logs / analyzer output ----
+err.txt
+err2.txt
+err3.txt
+out.txt
+out2.txt
+out3.txt
+lift_output.txt
+translator_output.txt
+build_output.log
+gdb_esp.txt
+
+# ---- Archives ----
+*.zip
+
+# ---- Third-party / tooling (re-downloadable, not source) ----
+tools/ghidra/
+tools/pcrecomp-main/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+
+# ---- Editor / IDE ----
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.swp
+*~
+
+# ---- OS ----
+Thumbs.db
+desktop.ini
+.DS_Store

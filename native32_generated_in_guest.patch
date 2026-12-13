@@ -1,0 +1,13 @@
+diff --git a/runtime/native32/native32.c b/runtime/native32/native32.c
+index 9ef2c0b..a170866 100644
+--- a/runtime/native32/native32.c
++++ b/runtime/native32/native32.c
+@@ -704,7 +704,7 @@ recomp_func_t recomp_lookup_import(uint32_t va) {
+         return NULL;
+     }
+     if (va < 0x10000u) return NULL;
+-    if (native32_in_guest(va) && !native_module_at(va) && !data_section_code(va)) return NULL;
++    if (native32_in_guest(va) && !native_module_at(va) && !data_section_code(va) && !native32_is_generated(va)) return NULL;
+     g_native_target = va;
+     return native32_is_generated(va) ? gen_bridge : native_bridge;
+ }

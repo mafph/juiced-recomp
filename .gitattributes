@@ -1,0 +1,14 @@
+# Normalize line endings in the repo; use sane checkouts per platform
+* text=auto
+
+# Shell scripts must stay LF even on Windows checkouts (used by WSL builds)
+*.sh text eol=lf
+
+# Batch files are safest as CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Never diff generated/large files
+*.zip binary
+*.pdb binary
+*.exe binary

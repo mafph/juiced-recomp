@@ -1,0 +1,38 @@
+[
+ {
+  "target": "0x467400",
+  "inside_function": null,
+  "refs": 1,
+  "first_ref": "0x4c3fd2",
+  "ref_function": "0x4c3d00",
+  "kind": "push imm",
+  "first_bytes": "568bc18b0d74"
+ },
+ {
+  "target": "0x49afd0",
+  "inside_function": null,
+  "refs": 1,
+  "first_ref": "0x49b100",
+  "ref_function": "0x49afa0",
+  "kind": "push imm",
+  "first_bytes": "d94120d85a20"
+ },
+ {
+  "target": "0x4bc984",
+  "inside_function": null,
+  "refs": 1,
+  "first_ref": "0x4bc7a5",
+  "ref_function": "0x4bc6f0",
+  "kind": "mov reg,imm",
+  "first_bytes": "aac74b0000c8"
+ },
+ {
+  "target": "0x4d3fe0",
+  "inside_function": null,
+  "refs": 1,
+  "first_ref": "0x4d45f0",
+  "ref_function": "0x4d44fc",
+  "kind": "mov [..],imm",
+  "first_bytes": "6a01c7059891"
+ }
+]

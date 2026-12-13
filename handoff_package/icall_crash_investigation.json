@@ -1,0 +1,22 @@
+{
+  "issue": "ICALL crash at 0x004EE000 - Windows called guest 0x004EE000, which is not lifted",
+  "root_cause": "SecuROM thunk table at 0x004EE000 has 20 E9 jmp slots interleaved with garbage bytes. Auto-discovery (thunk_tables) requires 16 consecutive E9 slots, so it correctly rejects this mixed table.",
+  "manual_fix_applied": "Added 20 thunk slots as seeds in translator.py discover_functions() (lines 66-88)",
+  "discovery_result": "8 thunks in 0x004EE000-0x004EE100 range discovered with is_thunk=True, 1 block, 1 instruction (jmp), size=5",
+  "problem": "These 8 thunks (0x004EE000, 0x004EE005, 0x004EE032, 0x004EE037, 0x004EE096, 0x004EE0C8, 0x004EE0CD) are MISSING from generated recomp_dispatch.c dispatch table",
+  "other_thunks_present": "Thunks at higher addresses (0x004EE070, 0x004EE130, 0x004EE2D0, etc.) ARE in dispatch table",
+  "lifter_behavior": "Lifter generates code for thunks (e.g., sub_004EE070 has RECOMP_ITAIL to target)",
+  "key_finding": "First 8 thunks have empty blocks dict in JSON (blocks: {}), while num_blocks=1, num_instructions=1. This suggests blocks are lost during JSON serialization or the Function object has empty blocks dict.",
+  "files_to_check": [
+    "tools/pcrecomp-main/tools/lift/translator.py - discover_functions() seeds, generate_recomp_files()",
+    "tools/pcrecomp-main/tools/disasm/disasm32.py - Function class, is_thunk detection, block serialization",
+    "tools/pcrecomp-main/tools/lift/lift32.py - lift_function() handling of thunks",
+    "src/recomp/gen/recomp_dispatch.c - dispatch table entries"
+  ],
+  "next_steps": [
+    "Check why thunks at 0x004EE000-0x004EE0CD have empty blocks in JSON but num_blocks=1",
+    "Verify if lift_function() is called for these thunks (they should be in chunk 23 based on index 9349)",
+    "Check if thunks with empty blocks fail silently in lift_function()",
+    "Add debug logging to see which functions are actually lifted"
+  ]
+}
