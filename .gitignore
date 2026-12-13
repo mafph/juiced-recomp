@@ -23,7 +23,6 @@ cmake_install.cmake
 *.so
 
 # ---- Generated recompiler output (huge, regenerable by translator.py) ----
-src/recomp/gen/
 src/recomp/gen2/
 src/game/recomp/gen/
 

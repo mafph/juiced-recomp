@@ -344,7 +344,24 @@ static void dump_thread_eips(void) {
 static void watchdog_dump(const char *phase) {
     fprintf(stderr, "\n[watchdog:%s] in sub_%08X, last native call %s, %u indirect calls\n",
             phase, g_cur_func, g_cur_import, g_icall_count);
-    dump_thread_eips(); native32_dump_threads(); fflush(stderr);
+    dump_thread_eips(); native32_dump_threads();
+    {
+        uint32_t p75 = *(uint32_t*)0x75E0EC;
+        uint32_t q = p75 ? *(uint32_t*)(p75 + 0x204) : 0;
+        if (q) {
+            uint32_t head = *(uint32_t*)(q + 0xC);
+            uint32_t first = head ? *(uint32_t*)head : 0;
+            uint32_t job = (first && first != head) ? *(uint32_t*)(first + 8) : 0;
+            uint32_t vtbl = job ? *(uint32_t*)job : 0;
+            fprintf(stderr, "  [queue 0x%08X] owner_tid=%u head=0x%08X first=0x%08X empty=%d job=0x%08X vtbl=0x%08X fn=0x%08X\n",
+                    q, *(uint32_t*)(q + 0x14), head, first, head == first, job, vtbl, vtbl ? *(uint32_t*)(vtbl + 4) : 0);
+            uint32_t ic0 = g_icall_count;
+            Sleep(1000);
+            first = head ? *(uint32_t*)head : 0;
+            fprintf(stderr, "  [queue +1s] first=0x%08X empty=%d dicalls=%u\n", first, head == first, g_icall_count - ic0);
+        }
+    }
+    fflush(stderr);
     int nw = 0;
     EnumWindows(enum_win_cb, (LPARAM)&nw);
     fprintf(stderr, "  process top-level windows: %d\n", nw);
