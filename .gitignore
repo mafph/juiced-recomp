@@ -30,9 +30,11 @@ src/game/recomp/gen/
 err.txt
 err2.txt
 err3.txt
+err*.txt
 out.txt
 out2.txt
 out3.txt
+out*.txt
 lift_output.txt
 translator_output.txt
 build_output.log

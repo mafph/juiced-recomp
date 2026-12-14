@@ -1,0 +1,57 @@
+# src/game: hand-written code and hooks. src/recomp/gen is only READ.
+#
+# hooks.txt lists guest functions, one "0x0049AFD0" per line. For each, the gen
+# file that defines sub_X is copied to <build>/gen_hooked/ with that DEFINITION
+# renamed to sub_X__orig. All callers (direct RECOMP_CALL and the dispatch
+# table) still name sub_X, which src/game/*.c now provides.
+set(GAME_DIR "${CMAKE_CURRENT_LIST_DIR}")
+set(HOOK_OUT "${CMAKE_BINARY_DIR}/gen_hooked")
+set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${GAME_DIR}/hooks.txt")
+
+file(STRINGS "${GAME_DIR}/hooks.txt" _lines REGEX "^[ \t]*0x[0-9A-Fa-f]+")
+set(_pending "")
+foreach(_l IN LISTS _lines)
+  string(REGEX MATCH "0x([0-9A-Fa-f]+)" _m "${_l}")
+  string(TOUPPER "${CMAKE_MATCH_1}" _a)
+  list(APPEND _pending "sub_${_a}")
+endforeach()
+list(REMOVE_DUPLICATES _pending)
+
+if(_pending)
+  set(_found "")
+  foreach(_src IN LISTS GEN_SOURCES)
+    file(READ "${_src}" _text)
+    set(_hit FALSE)
+    foreach(_f IN LISTS _pending)
+      set(_re "void ${_f}\\(void\\)([ \t\r\n]*{)")
+      if(_text MATCHES "${_re}")
+        string(REGEX REPLACE "${_re}" "void ${_f}__orig(void)\\1" _text "${_text}")
+        list(APPEND _found "${_f}")
+        set(_hit TRUE)
+      endif()
+    endforeach()
+    if(_hit)
+      get_filename_component(_name "${_src}" NAME)
+      set(_dst "${HOOK_OUT}/${_name}")
+      file(WRITE "${_dst}.tmp" "${_text}")
+      configure_file("${_dst}.tmp" "${_dst}" COPYONLY)  # keeps mtime if unchanged
+      set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${_src}")
+      list(REMOVE_ITEM GEN_SOURCES "${_src}")
+      list(APPEND GEN_SOURCES "${_dst}")
+      get_target_property(_tsrc juiced SOURCES)
+      list(REMOVE_ITEM _tsrc "${_src}")
+      list(APPEND _tsrc "${_dst}")
+      set_property(TARGET juiced PROPERTY SOURCES "${_tsrc}")
+      set_source_files_properties("${_dst}" PROPERTIES COMPILE_OPTIONS "/w;${GEN_OPT}")
+    endif()
+  endforeach()
+  foreach(_f IN LISTS _pending)
+    if(NOT _f IN_LIST _found)
+      message(FATAL_ERROR "hooks.txt: no definition of ${_f} in src/recomp/gen")
+    endif()
+  endforeach()
+endif()
+
+file(GLOB GAME_SOURCES CONFIGURE_DEPENDS "${GAME_DIR}/*.c")
+target_sources(juiced PRIVATE ${GAME_SOURCES})
+set_source_files_properties(${GAME_SOURCES} PROPERTIES INCLUDE_DIRECTORIES "${GAME_DIR}")

@@ -64,3 +64,8 @@
 - Fix: 17 SecuROM push/xchg+ret Thunks (Lifter machte normales ret) -> gen_securom_fix.py erzeugt src/runtime/securom_pushret_fix.h (100 nachgelieferte .text-Funktionen, native32_replace, MAX_REPLACE=2048).
 - Fix: Bink-Shims entfernt, binkw32.dll aus Spielordner vorgeladen.
 - OFFEN: Nach 'audio\music\music' haengt Hauptfenster 'Juiced' (nicht reagierend, unsichtbar); Thread in sub_0051CBA0 (Sleep(10)-Warteschleife auf [0x75E73C]/Liste ebx+0xC). Naechster Schritt: pruefen welcher Thread/Event nie signalisiert wird (--native-trace, CreateThread-Log NATIVE32_LOG_THREADS=1).
+
+## 6. Update 2026-12-13 (mach_release/mach_reacquire Fix)
+- **Root Cause des Infinite-Loading-Deadlocks:** Wenn ein Gast-Thread über `gen_bridge()` nativen SecuROM-Code betrat und dieser per Callback (`cb_run`) zurück in gelifteten Code sprang, stieg `m->depth` / `g_mach`-Rekursionstiefe auf 2. `native_bridge()` rief beim `Sleep(10)` nur einmal `mach_leave()` auf, sodass Thread 2 `g_mach` während des Schlafens behielt und den Hauptthread (`sub_0046B43D`) blockierte.
+- **Fix:** In [native32.c](file:///c:/Users/Marco/Projects/juiced/tools/pcrecomp-main/runtime/native32/native32.c) `native_bridge()` nutzt nun `int mach_depth = mach_release();` und `mach_reacquire(mach_depth);`. Zusätzlich in [host.c](file:///c:/Users/Marco/Projects/juiced/src/runtime/host.c) `SendMessageTimeoutA` statt `GetWindowTextA` im Watchdog.
+- **Ergebnis:** `juiced.exe` baut sauber, Hauptfenster `Juiced` läuft mit `Responding = True` und ~33,9s CPU-Aktivität statt bei 11s im Deadlock zu hängen.

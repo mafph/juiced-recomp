@@ -52,6 +52,7 @@ void sub_00498A40(void);
 void sub_00498F10(void);
 void sub_0049A900(void);
 void sub_0049AEC0(void);
+void sub_0049AFD0(void);
 void sub_0049AFF0(void);
 void sub_0049B120(void);
 void sub_0049B5B0(void);
@@ -110,6 +111,7 @@ void sub_0066B78C(void);
 void sub_0067E2C8(void);
 void sub_0067E2E9(void);
 void sub_0069DEC6(void);
+void sub_006AF370(void);
 void sub_006B1114(void);
 void sub_006C7359(void);
 
@@ -3663,6 +3665,39 @@ L_0049AF3E:
     ebx = POP32_VAL(esp); /* 0x0049AF4F: pop ebx */
     ecx = POP32_VAL(esp); /* 0x0049AF50: pop ecx */
     RECOMP_FLAGS_OUT(); esp += 12; { RECOMP_REGS_OUT(); return; } /* 0x0049AF51: ret 8 */
+    RECOMP_REGS_OUT();
+}
+
+void sub_0049AFD0(void) {
+    int _fpu_cmp = 0;
+    uint32_t _cf = 0;
+    int _df = 1;
+    uint32_t _flag_k = FK_NONE;
+    uint32_t _flag_a = 0, _flag_b = 0;
+    uint32_t _itail_tgt = 0;
+    RECOMP_REGS_LOCALS
+    RECOMP_ENTER(0x0049AFD0u);
+    RECOMP_REGS_IN();
+
+L_0049AFD0:
+    fp_push(*(float*)&MEM32(ecx + 0x20)); /* 0x0049AFD0: fld dword ptr [ecx + 0x20] */
+    _fpu_cmp = FPU_CMP(_ST(0), (double)*(float*)ADDR(edx + 0x20)); /* 0x0049AFD3: fcomp dword ptr [edx + 0x20] */
+    fp_pop();
+    eax = (eax & 0xFFFF0000u) | ((_fpu_cmp >= 0x10000) ? (uint32_t)(_fpu_cmp & 0x4700) : _fpu_cmp == 2 ? 0x4500u : _fpu_cmp < 0 ? 0x0100u : _fpu_cmp == 0 ? 0x4000u : 0x0000u); /* 0x0049AFD6: fnstsw ax */
+    /* test HI8(eax), 5 */ /* 0x0049AFD8: test ah, 5 */
+    _flag_a = (uint32_t)(HI8(eax)) << 24; _flag_b = (uint32_t)(5) << 24;
+    _cf = 0;
+    _flag_k = FK_NARROW(FK_TEST, 24);
+    if (RECOMP_PF((_flag_a & _flag_b), 24)) goto L_0049AFE3; /* 0x0049AFDB: jp 0x49afe3 */
+L_0049AFDD:
+    eax = 1; /* 0x0049AFDD: mov eax, 1 */
+    RECOMP_FLAGS_OUT(); esp += 4; { RECOMP_REGS_OUT(); return; } /* 0x0049AFE2: ret  */
+L_0049AFE3:
+    _flag_a = (uint32_t)(0); _flag_b = (uint32_t)(0);
+    eax = 0; /* 0x0049AFE3: xor eax, eax */
+    _cf = 0;
+    _flag_k = FK_TEST;
+    RECOMP_FLAGS_OUT(); esp += 4; { RECOMP_REGS_OUT(); return; } /* 0x0049AFE5: ret  */
     RECOMP_REGS_OUT();
 }
 
@@ -14302,6 +14337,39 @@ L_0069DF1C:
     RECOMP_REGS_OUT();
 }
 
+void sub_006AF370(void) {
+    int _fpu_cmp = 0;
+    uint32_t _cf = 0;
+    int _df = 1;
+    uint32_t _flag_k = FK_NONE;
+    uint32_t _flag_a = 0, _flag_b = 0;
+    uint32_t _itail_tgt = 0;
+    RECOMP_REGS_LOCALS
+    RECOMP_ENTER(0x006AF370u);
+    RECOMP_REGS_IN();
+
+L_006AF370:
+    _flag_a = (uint32_t)(LO8(eax)) << 24; _flag_b = (uint32_t)(0x86u) << 24;
+    _cf = (uint32_t)((uint32_t)(_flag_a + _flag_b) < (uint32_t)_flag_a);
+    SET_LO8(eax, LO8(eax) + 0x86u); /* 0x006AF370: add al, 0x86 */
+    _flag_k = FK_NARROW(FK_ADD, 24);
+    /* outsb: no port I/O under Win32 */ /* 0x006AF372: outsb dx, byte ptr [esi] */
+    _flag_a = (uint32_t)(MEM8(eax)) << 24; _flag_b = (uint32_t)(LO8(eax)) << 24;
+    _cf = (uint32_t)((uint32_t)(_flag_a + _flag_b) < (uint32_t)_flag_a);
+    MEM8(eax) = (uint8_t)(MEM8(eax) + LO8(eax)); /* 0x006AF373: add byte ptr [eax], al */
+    _flag_k = FK_NARROW(FK_ADD, 24);
+    _flag_a = (uint32_t)(MEM8(eax)) << 24; _flag_b = (uint32_t)(LO8(eax)) << 24;
+    _cf = (uint32_t)((uint32_t)(_flag_a + _flag_b) < (uint32_t)_flag_a);
+    MEM8(eax) = (uint8_t)(MEM8(eax) + LO8(eax)); /* 0x006AF375: add byte ptr [eax], al */
+    _flag_k = FK_NARROW(FK_ADD, 24);
+    _flag_a = (uint32_t)(MEM8(ebx)) << 24; _flag_b = (uint32_t)(LO8(eax)) << 24;
+    _cf = (uint32_t)((uint32_t)(_flag_a + _flag_b) < (uint32_t)_flag_a);
+    MEM8(ebx) = (uint8_t)(MEM8(ebx) + LO8(eax)); /* 0x006AF377: add byte ptr [ebx], al */
+    _flag_k = FK_NARROW(FK_ADD, 24);
+    RECOMP_ITAIL(0x006AF379u); { RECOMP_REGS_OUT(); return; } /* falls through */
+    RECOMP_REGS_OUT();
+}
+
 void sub_006B1114(void) {
     int _fpu_cmp = 0;
     uint32_t _cf = 0;
@@ -15073,6 +15141,7 @@ static void register_securom_pushret_fixes(void) {
     native32_replace(0x00498F10u, sub_00498F10);
     native32_replace(0x0049A900u, sub_0049A900);
     native32_replace(0x0049AEC0u, sub_0049AEC0);
+    native32_replace(0x0049AFD0u, sub_0049AFD0);
     native32_replace(0x0049AFF0u, sub_0049AFF0);
     native32_replace(0x0049B120u, sub_0049B120);
     native32_replace(0x0049B5B0u, sub_0049B5B0);
@@ -15131,6 +15200,7 @@ static void register_securom_pushret_fixes(void) {
     native32_replace(0x0067E2C8u, sub_0067E2C8);
     native32_replace(0x0067E2E9u, sub_0067E2E9);
     native32_replace(0x0069DEC6u, sub_0069DEC6);
+    native32_replace(0x006AF370u, sub_006AF370);
     native32_replace(0x006B1114u, sub_006B1114);
     native32_replace(0x006C7359u, sub_006C7359);
     native32_replace(0x004010EFu, fix_004010EF);

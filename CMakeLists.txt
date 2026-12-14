@@ -54,6 +54,7 @@ target_link_options(juiced PRIVATE /BASE:0x60000000 /FIXED:NO /DYNAMICBASE:NO
 set(GEN_OPT "/O1" CACHE STRING "optimisation for the generated C")
 set_source_files_properties(${GEN_SOURCES} PROPERTIES COMPILE_OPTIONS "/w;${GEN_OPT}")
 set_source_files_properties(src/runtime/host.c PROPERTIES COMPILE_OPTIONS "/W3")
+include(src/game/game.cmake)
 target_link_libraries(juiced PRIVATE user32 gdi32 kernel32 advapi32 dxguid winmm)
 
 option(JUICED_TRACE "record a ring buffer of lifted function entries" OFF)

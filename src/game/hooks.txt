@@ -1,0 +1,7 @@
+# One hooked guest function per line, e.g.
+# 0x00401000
+# Note: an address that host.c also overrides via native32_replace()
+# (securom_pushret_fix.h) keeps that override for INDIRECT calls.
+0x00434C70
+0x0048EED0
+0x004895D0

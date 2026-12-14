@@ -108,6 +108,8 @@ def main():
         0x00419156, 0x00535270, 0x00643DB7, 0x006B1114, 0x0050FBC3,
         0x005CA817, 0x004DC570, 0x0066B78C, 0x0069DEC6, 0x0055A175,
         0x0067E2E9, 0x006C7359, 0x00610985,
+        0x0049AFD0,  # float < comparator called via ICALL from sub_0049F510
+        0x006AF370,  # missing .rdata function pointer
     }
     sec_missing = find_securom_text_targets(pe, secs, in_disp)
     print(f'SecuROM->.text missing seeds: {len(sec_missing)}, push-ret seeds: {len(pushret_targets)}')

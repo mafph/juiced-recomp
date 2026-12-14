@@ -214,7 +214,21 @@ static void shim_OutputDebugStringA(void) {
     g_esp += 4 + 1 * 4;
 }
 
+static void shim_FreeLibrary(void) {
+    HMODULE h = (HMODULE)(uintptr_t)ARG(0);
+    HMODULE chk = NULL;
+    if (h && GetModuleHandleExA(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT,
+                                (LPCSTR)h, &chk) && chk == h) {
+        g_eax = (uint32_t)FreeLibrary(h);
+    } else {
+        fprintf(stderr, "[FreeLibrary] skipping invalid HMODULE 0x%08X\n", (uint32_t)(uintptr_t)h);
+        g_eax = 0;
+    }
+    g_esp += 4 + 1 * 4;
+}
+
 static native32_shim_t g_shims[] = {
+    { "FreeLibrary", shim_FreeLibrary },
     { "GlobalMemoryStatus", shim_GlobalMemoryStatus },
     { "MessageBoxA", shim_MessageBoxA },
     { "MessageBoxW", shim_MessageBoxW },
@@ -309,7 +323,7 @@ static BOOL CALLBACK enum_win_cb(HWND hwnd, LPARAM lp) {
     if (pid == GetCurrentProcessId()) {
         char title[128] = "", cls[128] = "";
         RECT rc = {0};
-        GetWindowTextA(hwnd, title, sizeof title);
+        SendMessageTimeoutA(hwnd, WM_GETTEXT, sizeof title, (LPARAM)title, SMTO_ABORTIFHUNG | SMTO_NORMAL, 50, NULL);
         GetClassNameA(hwnd, cls, sizeof cls);
         GetWindowRect(hwnd, &rc);
         fprintf(stderr, "  [hwnd %p] visible=%d class='%s' title='%s' rect=(%ld,%ld)-(%ld,%ld)\n",
@@ -319,62 +333,17 @@ static BOOL CALLBACK enum_win_cb(HWND hwnd, LPARAM lp) {
     return TRUE;
 }
 
-static void dump_thread_eips(void) {
-    HANDLE snap = CreateToolhelp32Snapshot(TH32CS_SNAPTHREAD, 0);
-    THREADENTRY32 te; te.dwSize = sizeof te;
-    if (snap == INVALID_HANDLE_VALUE) return;
-    for (BOOL ok = Thread32First(snap, &te); ok; ok = Thread32Next(snap, &te)) {
-        if (te.th32OwnerProcessID != GetCurrentProcessId() || te.th32ThreadID == GetCurrentThreadId()) continue;
-        HANDLE h = OpenThread(THREAD_SUSPEND_RESUME | THREAD_GET_CONTEXT, FALSE, te.th32ThreadID);
-        if (!h) continue;
-        if (SuspendThread(h) != (DWORD)-1) {
-            CONTEXT c; c.ContextFlags = CONTEXT_CONTROL | CONTEXT_INTEGER;
-            if (GetThreadContext(h, &c))
-                fprintf(stderr, "  [tid %lu] eip=%08lX esp=%08lX eax=%08lX ecx=%08lX edx=%08lX ebx=%08lX esi=%08lX edi=%08lX ebp=%08lX\n", te.th32ThreadID, c.Eip, c.Esp, c.Eax, c.Ecx, c.Edx, c.Ebx, c.Esi, c.Edi, c.Ebp);
-            ResumeThread(h);
-        }
-        CloseHandle(h);
-    }
-    CloseHandle(snap);
-}
-
-/* Second-phase watchdog: by the time this fires, the guest has been stuck in
- * the same sub_ for N seconds. Instead of killing the process, dump again and
- * let it live another 20 s so a transient deadlock can unwind. */
-static void watchdog_dump(const char *phase) {
-    fprintf(stderr, "\n[watchdog:%s] in sub_%08X, last native call %s, %u indirect calls\n",
-            phase, g_cur_func, g_cur_import, g_icall_count);
-    dump_thread_eips(); native32_dump_threads();
-    {
-        uint32_t p75 = *(uint32_t*)0x75E0EC;
-        uint32_t q = p75 ? *(uint32_t*)(p75 + 0x204) : 0;
-        if (q) {
-            uint32_t head = *(uint32_t*)(q + 0xC);
-            uint32_t first = head ? *(uint32_t*)head : 0;
-            uint32_t job = (first && first != head) ? *(uint32_t*)(first + 8) : 0;
-            uint32_t vtbl = job ? *(uint32_t*)job : 0;
-            fprintf(stderr, "  [queue 0x%08X] owner_tid=%u head=0x%08X first=0x%08X empty=%d job=0x%08X vtbl=0x%08X fn=0x%08X\n",
-                    q, *(uint32_t*)(q + 0x14), head, first, head == first, job, vtbl, vtbl ? *(uint32_t*)(vtbl + 4) : 0);
-            uint32_t ic0 = g_icall_count;
-            Sleep(1000);
-            first = head ? *(uint32_t*)head : 0;
-            fprintf(stderr, "  [queue +1s] first=0x%08X empty=%d dicalls=%u\n", first, head == first, g_icall_count - ic0);
-        }
-    }
-    fflush(stderr);
+static DWORD WINAPI watchdog(LPVOID unused) {
+    (void)unused;
+    Sleep(g_watchdog_s * 1000);
+    fprintf(stderr, "\n[watchdog] %lu s: in sub_%08X, last native call %s, %u indirect calls\n",
+            g_watchdog_s, g_cur_func, g_cur_import, g_icall_count);
     int nw = 0;
     EnumWindows(enum_win_cb, (LPARAM)&nw);
     fprintf(stderr, "  process top-level windows: %d\n", nw);
     native32_dump_icalls(8);
     fflush(stderr);
-}
-
-static DWORD WINAPI watchdog(LPVOID unused) {
-    (void)unused;
-    Sleep(g_watchdog_s * 1000);
-    watchdog_dump("t1");
-    Sleep(20 * 1000);
-    watchdog_dump("t2");
+    TerminateProcess(GetCurrentProcess(), 4);
     return 0;
 }
 
@@ -398,6 +367,12 @@ static void securom_native(uint32_t hi) {
     }
     native32_add_generated(SECUROM_LO, hi - SECUROM_LO);
     printf("  SecuROM 0x%08X-0x%08X: %d regions executable, calls into it run natively\n", SECUROM_LO, hi, n);
+}
+
+static DWORD WINAPI run_guest_main(LPVOID unused) {
+    (void)unused;
+    native32_call_guest(juiced_entry_va, 0, NULL);
+    return g_eax;
 }
 
 int main(int argc, char** argv) {
@@ -479,9 +454,15 @@ int main(int argc, char** argv) {
     if (g_watchdog_s) CloseHandle(CreateThread(NULL, 0, watchdog, NULL, 0, NULL));
     printf("  entering 0x%08X\n\n", juiced_entry_va);
     fflush(stdout);
-    native32_call_guest(juiced_entry_va, 0, NULL);
-    printf("\nentry returned eax=%08X\n", g_eax);
-    return (int)g_eax;
+    HANDLE th = CreateThread(NULL, 16u << 20, run_guest_main, NULL, STACK_SIZE_PARAM_IS_A_RESERVATION, NULL);
+    DWORD rc = 1;
+    if (th) {
+        WaitForSingleObject(th, INFINITE);
+        GetExitCodeThread(th, &rc);
+        CloseHandle(th);
+    }
+    printf("\nentry returned eax=%08X\n", rc);
+    return (int)rc;
 }
 
 #include "securom_pushret_fix.h"
